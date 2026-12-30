@@ -1,0 +1,12 @@
+{
+  "extends": "baseline.json",
+  "experiment_name": "intervention",
+  "description": "政策干预情景：与基准情景完全相同的随机种子、初始家庭、网络和随机冲击；自第 5 轮起对基准低收入家庭按初始收入的 10% 发放收入补贴。",
+  "intervention": {
+    "enabled": true,
+    "target_group": "low",
+    "subsidy_rate": 0.1,
+    "start_round": 5,
+    "basis": "initial_income"
+  }
+}

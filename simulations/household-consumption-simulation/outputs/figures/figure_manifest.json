@@ -1,0 +1,54 @@
+{
+  "dpi": 300,
+  "figures": [
+    {
+      "file": "fig1_network.png",
+      "path": "figures/fig1_network.png",
+      "title": "图1 家庭社会关系网络结构（仿真数据）",
+      "dpi": 300,
+      "size_bytes": 518475
+    },
+    {
+      "file": "fig2_group_upgrade.png",
+      "path": "figures/fig2_group_upgrade.png",
+      "title": "图2 各收入组平均消费结构升级指数变化（仿真数据）",
+      "dpi": 300,
+      "size_bytes": 193671
+    },
+    {
+      "file": "fig3_consumption_shares.png",
+      "path": "figures/fig3_consumption_shares.png",
+      "title": "图3 三类消费支出占比变化（仿真数据）",
+      "dpi": 300,
+      "size_bytes": 151925
+    },
+    {
+      "file": "fig4_policy_comparison.png",
+      "path": "figures/fig4_policy_comparison.png",
+      "title": "图4 基准与低收入补贴干预情景对比（仿真数据）",
+      "dpi": 300,
+      "size_bytes": 196724
+    },
+    {
+      "file": "fig5_group_policy_effect.png",
+      "path": "figures/fig5_group_policy_effect.png",
+      "title": "图5 不同收入群体政策干预效果比较（仿真数据）",
+      "dpi": 300,
+      "size_bytes": 167284
+    },
+    {
+      "file": "fig6_peer_sensitivity.png",
+      "path": "figures/fig6_peer_sensitivity.png",
+      "title": "图6 同伴影响强度参数敏感性分析（仿真数据）",
+      "dpi": 300,
+      "size_bytes": 182522
+    },
+    {
+      "file": "fig7_multi_seed_distribution.png",
+      "path": "figures/fig7_multi_seed_distribution.png",
+      "title": "图7 不同随机种子下政策干预差异分布（仿真数据）",
+      "dpi": 300,
+      "size_bytes": 240852
+    }
+  ]
+}

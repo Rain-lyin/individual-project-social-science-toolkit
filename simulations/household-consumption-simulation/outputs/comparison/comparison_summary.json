@@ -1,0 +1,15 @@
+{
+  "baseline_experiment": "baseline",
+  "intervention_experiment": "intervention",
+  "intervention_start_round": 5,
+  "initial_states_identical": true,
+  "pre_intervention_rounds_compared": 5,
+  "pre_intervention_metrics_identical": true,
+  "baseline_data_sha256": "0c04f22852b084e27d01699ac9637b7f85a7c27c1d6a51fe9bdd8bbd3244c05b",
+  "intervention_data_sha256": "e80d2203855fe36eb431fac85b2eeaf96cd51ad3a7c84f25359945cda62259fc",
+  "final_avg_upgrade_baseline": 0.5968321010857204,
+  "final_avg_upgrade_intervention": 0.6086685534426928,
+  "final_avg_upgrade_difference": 0.011836452356972393,
+  "final_low_group_upgrade_difference": 0.037430156879476206,
+  "note": "相对差异为 (干预-基准)/|基准|*100%；基准为 0 时记为“不适用”。仿真结果不代表真实总体因果效应。"
+}

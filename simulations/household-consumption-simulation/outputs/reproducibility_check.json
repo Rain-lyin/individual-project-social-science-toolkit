@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "n_agents": 100,
+  "rounds": 30,
+  "first_run_sha256": "0c04f22852b084e27d01699ac9637b7f85a7c27c1d6a51fe9bdd8bbd3244c05b",
+  "second_run_sha256": "0c04f22852b084e27d01699ac9637b7f85a7c27c1d6a51fe9bdd8bbd3244c05b",
+  "hashes_equal": true,
+  "trajectories_equal": true,
+  "round_metrics_equal": true,
+  "full_canonical_data_equal": true,
+  "records_compared": 3131,
+  "max_abs_difference": 0.0,
+  "excluded_from_comparison": [
+    "started_at",
+    "finished_at",
+    "elapsed_seconds",
+    "output paths",
+    "run metadata",
+    "timestamps"
+  ],
+  "note": "仅比较模型产生的轨迹与逐轮指标；时间戳、耗时、输出路径不参与一致性判定。",
+  "reproducible": true
+}

@@ -1,3 +1,4 @@
-# Protect binary fixtures (e.g., the mock CNKI PDF) from line-ending conversion
+# Protect binary fixtures (e.g., the mock CNKI PDF) and simulation figures from line-ending conversion
 *.pdf binary
 *.docx binary
+*.png binary

@@ -1,0 +1,9 @@
+# 居民收入增长与家庭消费结构升级多智能体仿真
+# 仅包含本项目实际使用的直接依赖（版本已在 Windows 11 + Python 3.13.17 验证）
+mesa==3.5.5
+networkx==3.7
+numpy==2.6.0
+pandas==3.1.2
+matplotlib==3.11.2
+streamlit==1.69.0
+pytest==9.2.0

@@ -1,0 +1,71 @@
+{
+  "peer_values": [
+    0.0,
+    0.2,
+    0.4,
+    0.6
+  ],
+  "seed": 42,
+  "results": [
+    {
+      "peer_influence_strength": 0.0,
+      "seed": 42,
+      "initial_avg_upgrade_index": 0.4870186398979991,
+      "final_avg_upgrade_index": 0.5910955477689204,
+      "delta_avg_upgrade_index": 0.10407690787092128,
+      "final_weighted_upgrade_index": 0.6454978233893647,
+      "group_low_upgrade_index": 0.4608422879811806,
+      "group_medium_upgrade_index": 0.5738420711040659,
+      "group_high_upgrade_index": 0.7443534431097997,
+      "mean_savings_rate": 0.12746458802476815,
+      "final_mean_income": 10648.308849093022,
+      "model_data_sha256": "9a7e4e77c9279737773d46c4f11d6e07ab1ec9724f1990c8ce8b6726120173d4",
+      "run_directory": "sensitivity/peer_0.0"
+    },
+    {
+      "peer_influence_strength": 0.2,
+      "seed": 42,
+      "initial_avg_upgrade_index": 0.4870186398979991,
+      "final_avg_upgrade_index": 0.5951328688569693,
+      "delta_avg_upgrade_index": 0.10811422895897016,
+      "final_weighted_upgrade_index": 0.6433565348589383,
+      "group_low_upgrade_index": 0.4692792228322057,
+      "group_medium_upgrade_index": 0.5792608784661962,
+      "group_high_upgrade_index": 0.7421491687360966,
+      "mean_savings_rate": 0.12762186872942738,
+      "final_mean_income": 10648.308849093022,
+      "model_data_sha256": "6c259d291f817177071402deac9834d34537a8996d1c9b3e6e8ab2e794028c0f",
+      "run_directory": "sensitivity/peer_0.2"
+    },
+    {
+      "peer_influence_strength": 0.4,
+      "seed": 42,
+      "initial_avg_upgrade_index": 0.4870186398979991,
+      "final_avg_upgrade_index": 0.5968321010857204,
+      "delta_avg_upgrade_index": 0.10981346118772128,
+      "final_weighted_upgrade_index": 0.6408859296233955,
+      "group_low_upgrade_index": 0.47174135453225013,
+      "group_medium_upgrade_index": 0.5833603325841465,
+      "group_high_upgrade_index": 0.7398852056412889,
+      "mean_savings_rate": 0.13001150554754162,
+      "final_mean_income": 10648.308849093022,
+      "model_data_sha256": "0c04f22852b084e27d01699ac9637b7f85a7c27c1d6a51fe9bdd8bbd3244c05b",
+      "run_directory": "sensitivity/peer_0.4"
+    },
+    {
+      "peer_influence_strength": 0.6,
+      "seed": 42,
+      "initial_avg_upgrade_index": 0.4870186398979991,
+      "final_avg_upgrade_index": 0.5969469681232625,
+      "delta_avg_upgrade_index": 0.10992832822526344,
+      "final_weighted_upgrade_index": 0.6380276468813443,
+      "group_low_upgrade_index": 0.47139273210386434,
+      "group_medium_upgrade_index": 0.5857339617815795,
+      "group_high_upgrade_index": 0.7374518792649045,
+      "mean_savings_rate": 0.13417170885768517,
+      "final_mean_income": 10648.308849093022,
+      "model_data_sha256": "f8a803a07561117021e0bddae8e6c940aa81ed17f4c874678ca45e49a9afaaeb",
+      "run_directory": "sensitivity/peer_0.6"
+    }
+  ]
+}

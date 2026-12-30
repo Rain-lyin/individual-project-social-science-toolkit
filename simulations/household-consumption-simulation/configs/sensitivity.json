@@ -1,0 +1,11 @@
+{
+  "extends": "baseline.json",
+  "experiment_name": "sensitivity",
+  "description": "参数敏感性：仅改变同伴影响强度（0.0、0.2、0.4、0.6），其他参数、随机种子与初始状态保持一致。",
+  "sensitivity": {
+    "peer_values": [0.0, 0.2, 0.4, 0.6],
+    "base_seed": 42,
+    "multi_seed_count": 10,
+    "multi_seed_start": 42
+  }
+}

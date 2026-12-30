@@ -2,7 +2,7 @@
 
 本目录是发布版示例的总入口。所有示例均使用**合成/演示材料或公开元数据**，仅用于演示工具操作、数据结构和科研工作流，不得当作真实研究证据、真实检索推荐或论文全文。
 
-## 1. 老师快速体验：两个无需 API Key 的离线演示
+## 1. 老师快速体验：三个无需 API Key 的独立演示
 
 在项目根目录执行（先按根 README 创建并安装 `.venv` 依赖；ResearchRabbit 演示只需要 Node.js）：
 
@@ -27,6 +27,20 @@ powershell -ExecutionPolicy Bypass -File examples\run-offline-demos.ps1
 
 > 说明：脚本优先使用项目 `.venv\Scripts\python.exe`，不存在时回退到 PATH 中的 `python`；仅执行离线演示，不联网、不调用模型。
 
+**演示三（独立仿真项目）**：`simulations/household-consumption-simulation/` 使用自己的 `requirements.txt` 与独立 `.venv`，不需要任何 API Key。从仓库根目录执行：
+
+```powershell
+Set-Location simulations\household-consumption-simulation
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -X utf8 -B examples\minimal_run.py
+.\.venv\Scripts\python.exe -X utf8 -B run_experiments.py --output-root runs\demo-experiments
+.\.venv\Scripts\python.exe -m streamlit run app.py
+Set-Location ..\..
+```
+
+该演示生成 100 个家庭 Agent × 30 轮的基准、A/B 干预、参数敏感性、固定 seed 复现、10 seed 配对与 7 张图；公开参考结果已保存在 `simulations/household-consumption-simulation/outputs/`，复跑请写入新的 `runs\...` 目录，不要覆盖公开结果。完整说明见 [simulations/household-consumption-simulation/README.md](../simulations/household-consumption-simulation/README.md)。全部为合成/仿真数据，不调用真实 LLM/API。
+
 ## 2. 各工具最小案例位置
 
 | 工具 | 最小案例/演示入口 | 输入 | 预期输出 |
@@ -39,6 +53,7 @@ powershell -ExecutionPolicy Bypass -File examples\run-offline-demos.ps1
 | social-science-toolkit | `.opencode/skills/social-science-toolkit/examples/minimal-case/` | 合成进度/交接/维护场景 | 导航、进度与交接判断模板 |
 | dsh-researchrabbit-assistant | `plugins/dsh-researchrabbit-assistant/demo/` | 4 条演示题录、2 篇种子登记、6 条演示导入 | 种子回读 + 去重分类结果 |
 | composer-counter | `plugins/composer-counter/test.mjs` | 模拟客户端草稿文本 | 字素计数断言（无界面截图） |
+| 家庭消费结构升级多智能体仿真系统 | `simulations/household-consumption-simulation/examples/minimal_run.py` | 10 个合成家庭、3 轮 | 运行成功并打印升级指数/消费占比（纯内存）；完整实验入口 `run_experiments.py` |
 
 更详细的示例说明、数据转换与人工审批要求见 [docs/skill-examples.md](../docs/skill-examples.md)。
 
@@ -48,6 +63,7 @@ powershell -ExecutionPolicy Bypass -File examples\run-offline-demos.ps1
 - `review-gen`、`gap-analysis`、`social-science-toolkit`、`skill-creator` 的最小案例使用合成材料（`SYN-R01`–`SYN-R05`、`(fictional)` 刊名、`example.invalid` 链接、虚构 Skill 名称等）。
 - `my-paper-search/examples/minimal-case/` 含公开 API 返回的公开题录元数据示例，用于展示输出结构，不是论文全文，也不构成正式纳入证据。
 - 所有示例输出不代表真实模型运行结果，也不构成真实科研结论；真实研究必须由研究者完成全文阅读、证据核验和人工审批。
+- 独立仿真项目的全部家庭 Agent、网络与实验结果均为合成/仿真数据，仅用于模型内机制演示，不是真实调查数据或真实政策因果效应。
 
 ## 4. 相关文档
 

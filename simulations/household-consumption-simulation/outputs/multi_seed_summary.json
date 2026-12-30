@@ -1,0 +1,30 @@
+{
+  "n_seeds": 10,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "mean_baseline_avg_upgrade_index": 0.5975110354954705,
+  "mean_intervention_avg_upgrade_index": 0.6090146936673623,
+  "mean_diff_avg_upgrade_index": 0.011503658171891884,
+  "sd_diff_avg_upgrade_index": 0.0009392056235971037,
+  "min_diff_avg_upgrade_index": 0.010006190986473706,
+  "median_diff_avg_upgrade_index": 0.011603400167990385,
+  "max_diff_avg_upgrade_index": 0.0127928817231171,
+  "positive_count": 10,
+  "negative_count": 0,
+  "zero_count": 0,
+  "direction_consistency": "all_positive",
+  "mean_diff_low_group_upgrade_index": 0.036387080726139095,
+  "sd_diff_low_group_upgrade_index": 0.002961205630592093,
+  "positive_count_low_group": 10,
+  "note": "多 seed 配对仿真用于检查结果方向稳健性，不等同于真实总体的统计推断或因果识别。"
+}

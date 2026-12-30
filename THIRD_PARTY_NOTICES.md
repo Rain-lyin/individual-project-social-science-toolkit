@@ -17,6 +17,7 @@
 | `skill-creator` | `.opencode/skills/skill-creator/` | 第三方/课程工具（保留并小范围修改） | 目录内带 `LICENSE.txt`（Apache License 2.0 文本）；上游作者、版本与版权人未在目录内明确标注；发布副本包含 UTF-8 读取兼容性相关小修改 | 目录内保留 `LICENSE.txt`；使用与再分发时遵循该文件 |
 | `skill-quality-reviewer` | **未收录源码** | 第三方/课程工具 | 无 LICENSE 文件，来源与再分发许可未确认 | 未确认；见 `docs/unpublished-skills.md` |
 | `skill-improver` | **未收录源码** | 第三方/课程工具 | 无 LICENSE 文件，来源与再分发许可未确认 | 未确认；见 `docs/unpublished-skills.md` |
+| 居民收入与家庭消费结构升级多智能体仿真系统 | `simulations/household-consumption-simulation/` | 自研（课程 Lesson8 独立仿真项目） | 使用 Mesa 3 + networkx 的规则型家庭 Agent 与 Streamlit 配置台；纯规则模型，运行时不调用 LLM/API；公开版反思文档未收录未确认的个人内容 | 由作者自行决定；第三方依赖（Mesa、networkx、numpy、pandas、matplotlib、Streamlit、pytest）遵循各自许可证 |
 
 ## 2. 课程基线与原创贡献说明
 
@@ -32,6 +33,7 @@
 - 文献与数据服务：arXiv、Google Scholar（通过 SerpAPI）、Web of Science、OpenAlex、Crossref、AMiner、CNKI（知网）、ResearchRabbit。
 - 可选科研服务/协议：Zotero 及 Zotero MCP、StatsPAI 及 StatsPAI MCP；`gap-analysis` 的可选联网检索取决于 OpenCode 所配置的搜索 Provider。
 - Python 包（详见 `requirements.txt`）：PyYAML、python-docx、python-dotenv、playwright、pypdf，以及它们的传递依赖；通过 PyPI 安装时遵循各包自身许可证。
+- 独立仿真项目的 Python 包（详见 `simulations/household-consumption-simulation/requirements.txt`，独立安装）：Mesa 3.5.5、networkx 3.7、numpy 2.6.0、pandas 3.1.2、matplotlib 3.11.2、Streamlit 1.69.0、pytest 9.2.0，以及它们的传递依赖；通过 PyPI 安装时遵循各包自身许可证。Mesa 参考：ter Hoeven et al. (2025), Journal of Open Source Software, DOI: 10.21105/joss.07668。
 - 浏览器：Microsoft Edge / Google Chrome（系统浏览器）或 Playwright Chromium（另行安装）。
 
 ## 4. 数据与合成材料声明
@@ -39,6 +41,7 @@
 - `.opencode/skills/my-paper-search/examples/offline-demo/`、`plugins/dsh-researchrabbit-assistant/demo/` 与 `tests/fixtures/LOCAL_TEST_ONLY_*` 使用**合成或演示题录元数据**，不代表真实检索推荐、真实研究结论或论文全文；不包含个人文献库、真实账号或受限制数据库内容。
 - `review-gen`、`gap-analysis`、`social-science-toolkit` 的最小案例使用合成材料（`SYN-R01`–`SYN-R05`、虚构刊名、`example.invalid` 链接等），不得用于正式论文、报告、审批或科研证据。
 - `my-paper-search/examples/minimal-case/` 保留了一次公开 API 检索流程的示例输出（arXiv/OpenAlex/Crossref 等公开题录元数据），仅用于演示字段与结构，不是论文全文，也不构成纳入综述的证据。
+- `simulations/household-consumption-simulation/` 的全部 100 个家庭 Agent、网络、轨迹、指标、A/B 实验、敏感性与 10 seed 配对结果均为**合成/仿真数据**，图表均标注“仿真数据”；不代表真实家庭、CFPS/CHFS/CSS 等调查数据或省级面板，不构成真实政策因果结论，也不替代实证研究。
 
 ## 5. 致谢
 

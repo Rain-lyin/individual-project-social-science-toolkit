@@ -1,0 +1,22 @@
+# Python 环境与缓存
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/
+
+# 本地凭据（本项目不需要任何 API Key；仅作通用防护）
+.env
+.env.*
+
+# 临时文件与系统文件
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# 用户后续重新运行产生的输出目录（不覆盖、不提交；公开参考结果 outputs/ 不忽略）
+runs/
+
+# 说明：outputs/ 下的 baseline、intervention、sensitivity、comparison、figures
+# 为本次仿真真实生成的结果与报告证据，保留在项目目录中，不忽略。

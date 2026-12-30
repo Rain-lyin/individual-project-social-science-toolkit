@@ -88,3 +88,8 @@ desktop.ini
 # --- 内部改进核对文件（不得发布） ---
 original-*.json
 改进*.md
+
+# --- Lesson8 独立仿真项目：保留公开参考结果 outputs/，忽略用户复跑目录与本地凭据/配置 ---
+/simulations/household-consumption-simulation/runs/
+/simulations/household-consumption-simulation/outputs-rerun*/
+/simulations/household-consumption-simulation/.streamlit/

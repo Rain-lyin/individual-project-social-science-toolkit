@@ -1,0 +1,291 @@
+{
+  "experiment_name": "intervention",
+  "model_name": "household-consumption-simulation",
+  "model_version": "1.0.0",
+  "status": "success",
+  "success": true,
+  "started_at": "2026-12-31T02:23:35+08:00",
+  "finished_at": "2026-12-31T02:23:36+08:00",
+  "elapsed_seconds": 0.346811,
+  "seed": 42,
+  "n_agents": 100,
+  "rounds": 30,
+  "config": {
+    "model_name": "household-consumption-simulation",
+    "model_version": "1.0.0",
+    "experiment_name": "intervention",
+    "description": "政策干预情景：与基准情景完全相同的随机种子、初始家庭、网络和随机冲击；自第 5 轮起对基准低收入家庭按初始收入的 10% 发放收入补贴。",
+    "n_agents": 100,
+    "rounds": 30,
+    "seed": 42,
+    "network": {
+      "topology": "small_world",
+      "k": 4,
+      "rewire_probability": 0.3
+    },
+    "income": {
+      "growth_rate_per_round": 0.008,
+      "shock_sigma": 0.01,
+      "group_shares": {
+        "low": 0.3,
+        "medium": 0.4,
+        "high": 0.3
+      },
+      "group_ranges": {
+        "low": [
+          3000.0,
+          5000.0
+        ],
+        "medium": [
+          5000.0,
+          10000.0
+        ],
+        "high": [
+          10000.0,
+          20000.0
+        ]
+      },
+      "mpc_by_group": {
+        "low": 0.95,
+        "medium": 0.88,
+        "high": 0.78
+      },
+      "mpc_noise": 0.02,
+      "min_mpc": 0.5,
+      "max_mpc": 0.99
+    },
+    "household": {
+      "size_min": 1,
+      "size_max": 5,
+      "basic_need_per_capita": 900.0,
+      "basic_need_group_multiplier": {
+        "low": 1.0,
+        "medium": 1.15,
+        "high": 1.35
+      },
+      "preference_by_group": {
+        "low": 0.55,
+        "medium": 0.58,
+        "high": 0.6
+      },
+      "preference_noise": 0.08,
+      "preference_min": 0.1,
+      "preference_max": 0.9,
+      "peer_susceptibility_min": 0.6,
+      "peer_susceptibility_max": 1.4
+    },
+    "peer": {
+      "influence_strength": 0.4,
+      "apc_gain": 0.5,
+      "max_weight": 0.9,
+      "min_apc": 0.05,
+      "max_apc": 0.99
+    },
+    "measurement": {
+      "food_share_of_survival": 0.6,
+      "education_share_of_development": 0.6
+    },
+    "intervention": {
+      "enabled": true,
+      "target_group": "low",
+      "subsidy_rate": 0.1,
+      "start_round": 5,
+      "basis": "initial_income"
+    },
+    "sensitivity": {
+      "peer_values": [
+        0.0,
+        0.2,
+        0.4,
+        0.6
+      ],
+      "base_seed": 42,
+      "multi_seed_count": 10,
+      "multi_seed_start": 42
+    },
+    "output": {
+      "figures_dpi": 300
+    }
+  },
+  "network": {
+    "topology": "small_world",
+    "params": {
+      "k": 4,
+      "rewire_probability": 0.3
+    },
+    "nodes": 100,
+    "edges": 200,
+    "connected": true,
+    "average_degree": 4.0,
+    "density": 0.040404,
+    "cross_income_group_edge_ratio": 0.645,
+    "edges_file": "network_edges.csv"
+  },
+  "intervention": {
+    "enabled": true,
+    "target_group": "low",
+    "subsidy_rate": 0.1,
+    "start_round": 5,
+    "basis": "initial_income"
+  },
+  "initial_state": {
+    "summary": {
+      "n_agents": 100,
+      "mean_income": 8317.083422716356,
+      "mean_total_consumption": 6990.688060506696,
+      "mean_savings_rate": 0.12551853200235508,
+      "survival_share": 0.4506670840272378,
+      "development_share": 0.3244902963501768,
+      "enjoyment_share": 0.2248426196225853,
+      "avg_upgrade_index": 0.4870186398979991,
+      "weighted_upgrade_index": 0.5493329159727621,
+      "group_low_upgrade_index": 0.3389976764888024,
+      "group_medium_upgrade_index": 0.4620803448012,
+      "group_high_upgrade_index": 0.6682906634362613
+    },
+    "initial_agents_file": "initial_agents.csv",
+    "initial_state_sha256": "bc071c71483719ebab62c2524a53ca621b5d2b908eb9e5adb9a176fb45ef8b1a"
+  },
+  "final_state": {
+    "summary": {
+      "mean_income": 10771.620279657149,
+      "mean_total_consumption": 8955.788984589482,
+      "mean_savings_rate": 0.12921884578723905,
+      "survival_share": 0.3537879248218169,
+      "development_share": 0.37641792730652535,
+      "enjoyment_share": 0.2697941478716578,
+      "avg_upgrade_index": 0.6086685534426928,
+      "weighted_upgrade_index": 0.646212075178183,
+      "mean_engel_complement": 0.7652011320656156,
+      "mean_education_share": 0.2109813263596316,
+      "group_low_upgrade_index": 0.5091715114117263,
+      "group_medium_upgrade_index": 0.5843423566609449,
+      "group_high_upgrade_index": 0.7406005245159898,
+      "group_low_mean_income": 5655.585592297816,
+      "group_low_mean_total_consumption": 5413.251651380944,
+      "mean_subsidy": 123.31143056412739
+    },
+    "final_agents_file": "final_agents.csv"
+  },
+  "trajectory": {
+    "agent_trajectories_file": "agent_trajectories.csv",
+    "agent_trajectory_rows": 3100,
+    "round_metrics_file": "round_metrics.csv",
+    "round_metrics_rows": 31
+  },
+  "core_metrics": {
+    "initial": {
+      "round": 0,
+      "n_agents": 100,
+      "mean_income": 8317.083422716356,
+      "mean_market_income": 8317.083422716356,
+      "mean_subsidy": 0.0,
+      "subsidy_total": 0.0,
+      "mean_total_consumption": 6990.688060506696,
+      "mean_savings": 1326.3953622096594,
+      "mean_savings_rate": 0.12551853200235508,
+      "survival_share": 0.4506670840272378,
+      "development_share": 0.3244902963501768,
+      "enjoyment_share": 0.2248426196225853,
+      "avg_upgrade_index": 0.4870186398979991,
+      "weighted_upgrade_index": 0.5493329159727621,
+      "mean_engel_complement": 0.6922111839387994,
+      "mean_education_share": 0.1700856795147801,
+      "mean_survival_consumption": 3150.4730035725793,
+      "mean_development_consumption": 2268.4104404454606,
+      "mean_enjoyment_consumption": 1571.8046164886557,
+      "basic_needs_met_rate": 0.96,
+      "unmet_basic_needs_count": 4,
+      "group_low_n": 30,
+      "group_low_upgrade_index": 0.3389976764888024,
+      "group_low_weighted_upgrade_index": 0.35189977507415604,
+      "group_low_mean_income": 4110.381018804245,
+      "group_low_mean_total_consumption": 3934.694944546651,
+      "group_low_mean_savings_rate": 0.0416562751982289,
+      "group_low_mean_subsidy": 0.0,
+      "group_low_survival_share": 0.648100224925844,
+      "group_medium_n": 40,
+      "group_medium_upgrade_index": 0.4620803448012,
+      "group_medium_weighted_upgrade_index": 0.4702474398979142,
+      "group_medium_mean_income": 6990.187577916289,
+      "group_medium_mean_total_consumption": 6154.28833297518,
+      "group_medium_mean_savings_rate": 0.11874459656496814,
+      "group_medium_mean_subsidy": 0.0,
+      "group_medium_survival_share": 0.5297525601020859,
+      "group_high_n": 30,
+      "group_high_upgrade_index": 0.6682906634362613,
+      "group_high_weighted_upgrade_index": 0.6770705528637014,
+      "group_high_mean_income": 14292.980286361886,
+      "group_high_mean_total_consumption": 11161.880813175429,
+      "group_high_mean_savings_rate": 0.2184127027229972,
+      "group_high_mean_subsidy": 0.0,
+      "group_high_survival_share": 0.3229294471362986
+    },
+    "final": {
+      "round": 30,
+      "n_agents": 100,
+      "mean_income": 10771.620279657149,
+      "mean_market_income": 10648.308849093022,
+      "mean_subsidy": 123.31143056412739,
+      "subsidy_total": 12331.143056412739,
+      "mean_total_consumption": 8955.788984589482,
+      "mean_savings": 1815.831295067666,
+      "mean_savings_rate": 0.12921884578723905,
+      "survival_share": 0.3537879248218169,
+      "development_share": 0.37641792730652535,
+      "enjoyment_share": 0.2697941478716578,
+      "avg_upgrade_index": 0.6086685534426928,
+      "weighted_upgrade_index": 0.646212075178183,
+      "mean_engel_complement": 0.7652011320656156,
+      "mean_education_share": 0.2109813263596316,
+      "mean_survival_consumption": 3168.45,
+      "mean_development_consumption": 3371.119526973784,
+      "mean_enjoyment_consumption": 2416.2194576156985,
+      "basic_needs_met_rate": 1.0,
+      "unmet_basic_needs_count": 0,
+      "group_low_n": 30,
+      "group_low_upgrade_index": 0.5091715114117263,
+      "group_low_weighted_upgrade_index": 0.5178498676790358,
+      "group_low_mean_income": 5655.585592297816,
+      "group_low_mean_total_consumption": 5413.251651380944,
+      "group_low_mean_savings_rate": 0.0407399099116985,
+      "group_low_mean_subsidy": 411.0381018804246,
+      "group_low_survival_share": 0.48215013232096415,
+      "group_medium_n": 40,
+      "group_medium_upgrade_index": 0.5843423566609449,
+      "group_medium_weighted_upgrade_index": 0.5837880491070724,
+      "group_medium_mean_income": 8853.018259138922,
+      "group_medium_mean_total_consumption": 7833.148454785031,
+      "group_medium_mean_savings_rate": 0.1121751276305872,
+      "group_medium_mean_subsidy": 0.0,
+      "group_medium_survival_share": 0.41621195089292773,
+      "group_high_n": 30,
+      "group_high_upgrade_index": 0.7406005245159898,
+      "group_high_weighted_upgrade_index": 0.7424470490615186,
+      "group_high_mean_income": 18445.790994374118,
+      "group_high_mean_total_consumption": 13995.180357537289,
+      "group_high_mean_savings_rate": 0.240422739204982,
+      "group_high_mean_subsidy": 0.0,
+      "group_high_survival_share": 0.2575529509384814
+    },
+    "change_avg_upgrade_index": 0.12164991354469368
+  },
+  "model_data_sha256": "e80d2203855fe36eb431fac85b2eeaf96cd51ad3a7c84f25359945cda62259fc",
+  "model_calls": {
+    "llm_used": false,
+    "backend": "rule-based-mock (Mesa 3.x)",
+    "llm_calls": 0,
+    "api_calls": 0,
+    "tokens": 0,
+    "cost_usd": 0.0,
+    "note": "纯规则型仿真，未调用真实 LLM、付费 API 或任何外部模型服务。"
+  },
+  "output_files": [
+    "agent_trajectories.csv",
+    "round_metrics.csv",
+    "initial_agents.csv",
+    "final_agents.csv",
+    "network_edges.csv",
+    "run.json"
+  ]
+}
