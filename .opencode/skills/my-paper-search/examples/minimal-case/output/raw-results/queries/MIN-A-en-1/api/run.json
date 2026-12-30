@@ -1,0 +1,32 @@
+{
+  "query": "household income consumption structure upgrading",
+  "requested_sources": [
+    "openalex",
+    "crossref"
+  ],
+  "limit_per_source": 5,
+  "from_year": 2015,
+  "started_at": "2026-12-29T16:21:26+00:00",
+  "sources": {
+    "openalex": {
+      "status": "success",
+      "total_reported": 73834,
+      "raw_format": "json",
+      "started_at": "2026-12-29T16:21:26+00:00",
+      "retrieved_at": "2026-12-29T16:21:29+00:00",
+      "raw_count": 5
+    },
+    "crossref": {
+      "status": "success",
+      "total_reported": 1184057,
+      "raw_format": "json",
+      "started_at": "2026-12-29T16:21:29+00:00",
+      "retrieved_at": "2026-12-29T16:21:37+00:00",
+      "raw_count": 5
+    }
+  },
+  "finished_at": "2026-12-29T16:21:37+00:00",
+  "raw_count": 10,
+  "unique_count": 9,
+  "status": "complete"
+}

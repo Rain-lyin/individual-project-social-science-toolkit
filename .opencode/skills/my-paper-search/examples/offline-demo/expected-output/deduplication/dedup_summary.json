@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-12-30T13:48:23+00:00",
+  "input": "<demo>/input/synthetic-records.csv",
+  "raw_records": 7,
+  "unique_papers_including_history": 6,
+  "within_batch_duplicates": 1,
+  "within_batch_duplicate_ratio": 0.1429,
+  "multi_record_clusters": 1,
+  "same_work_multi_source": 1,
+  "within_source_duplicate_clusters": 0,
+  "new_vs_pools": 6,
+  "existing_in_pools": 0,
+  "suspected_duplicate_needs_review": 0,
+  "in_review_pool": 0,
+  "in_rag_library": 0,
+  "version_relation_pairs": 0,
+  "suspected_relation_pairs": 0,
+  "identity_registry": "<demo>/expected-output/deduplication/paper_identity_registry.csv",
+  "identity_registry_entries": 6,
+  "reused_old_ids": 0,
+  "new_ids": 6,
+  "pending_manual_id_check": 0,
+  "per_source_raw": {
+    "openalex": 3,
+    "crossref": 4
+  },
+  "per_source_unique_papers": {
+    "openalex": 3,
+    "crossref": 4
+  },
+  "pools_loaded": []
+}

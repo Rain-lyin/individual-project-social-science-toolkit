@@ -1,0 +1,24 @@
+% LOCAL_FUNCTIONAL_TEST_FIXTURE: 仅用于本地功能测试，不是真实论文，不代表 ResearchRabbit 真实推荐。
+TY  - JOUR
+TI  - 【本地功能测试夹具】居民收入与消费结构升级 RIS 记录
+AU  - 测试作者甲
+AU  - 测试作者乙
+PY  - 2026
+JO  - 本地功能测试期刊（非真实）
+DO  - 10.5555/local.fixture.ris.zh
+AB  - LOCAL_FUNCTIONAL_TEST_FIXTURE：这条中文 RIS 摘要用于验证多行摘要拼合。
+AB  - 第二行仍然只是测试数据，不是真实研究结论。
+UR  - https://example.invalid/local-fixture-ris-zh
+KW  - 本地功能测试夹具
+ER  - 
+
+TY  - JOUR
+TI  - LOCAL TEST FIXTURE: Synthetic RIS Record for Dedup Test
+AU  - Fixture, Alice
+AU  - Example, Bob
+PY  - 2026
+JO  - Local Functional Test Fixture (NOT A REAL JOURNAL)
+DO  - 10.5555/local.fixture.ris.en
+AB  - LOCAL_FUNCTIONAL_TEST_FIXTURE synthetic RIS abstract for local functional testing only.
+UR  - https://example.invalid/local-fixture-ris-en
+ER  - 

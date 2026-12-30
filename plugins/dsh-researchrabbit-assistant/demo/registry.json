@@ -1,0 +1,23 @@
+{
+  "demo": true,
+  "papers": {
+    "R13": {
+      "paper_id": "R13",
+      "title": "Impact of the Digital Economy and Financial Development on Residents’ Consumption Upgrading: Evidence from Mainland China",
+      "doi": "10.3390/su15108041",
+      "journal": "Sustainability",
+      "year": "2023",
+      "authors": "Dongjing Chen; Xiaotong Guo",
+      "raw_chunks": 0
+    },
+    "R12": {
+      "paper_id": "R12",
+      "title": "Digital economy and consumption upgrading: Scale effect or structure effect?",
+      "doi": "10.1007/s10644-023-09571-z",
+      "journal": "Economic Change and Restructuring",
+      "year": "2023",
+      "authors": "Dong Guo; Lin Li; Lu Qiao; Fengyu Qi",
+      "raw_chunks": 0
+    }
+  }
+}

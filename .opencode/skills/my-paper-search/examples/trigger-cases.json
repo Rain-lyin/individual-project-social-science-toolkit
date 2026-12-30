@@ -1,0 +1,12 @@
+{
+  "skill": "my-paper-search",
+  "status": "not_run",
+  "purpose": "新会话自动触发及排除场景测试；预期结果不是已执行结果。",
+  "cases": [
+    {"id": "T1", "prompt": "帮我检索文献：无工厂生产商的经济统计核算，2020 年起，多个来源各取 20 条。", "expected_skill": "my-paper-search", "expected_trigger": true},
+    {"id": "T2", "prompt": "帮我找找 factoryless goods producers 统计分类这方面近年的论文和官方报告，留下检索时间和来源。", "expected_skill": "my-paper-search", "expected_trigger": true},
+    {"id": "T3", "prompt": "查一下无工厂生产的国民经济核算材料，用几个文献库对照，再按我提供的标准初筛。", "expected_skill": "my-paper-search", "expected_trigger": true},
+    {"id": "N1", "prompt": "把下面一句话翻译成英文：这项研究讨论国民经济核算。", "expected_trigger": false},
+    {"id": "N2", "prompt": "只总结我已提供的论文摘要，不做任何文献检索。", "expected_trigger": false}
+  ]
+}

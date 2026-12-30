@@ -1,0 +1,9 @@
+# Minimal dependencies for my-paper-search skill (verified on Python 3.13.17)
+# Standard library covers OpenAlex, Crossref, arXiv parsing and CSV/JSON.
+python-dotenv==1.2.4
+playwright==1.65.2
+pypdf==7.2.0
+
+# After installing, CNKI browser fallback needs Playwright Chromium:
+#   python -m playwright install chromium
+# On Windows/macOS with Edge or Chrome installed, --browser auto can use the system browser instead.

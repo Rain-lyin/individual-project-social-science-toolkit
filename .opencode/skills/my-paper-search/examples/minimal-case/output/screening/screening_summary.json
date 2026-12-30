@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-12-29T16:21:37+00:00",
+  "criteria_id": "minimal-example-household-income",
+  "confirmed_by_user": true,
+  "input_papers": 9,
+  "proposed_decisions": {
+    "待定": 3,
+    "拟排除": 3,
+    "拟纳入": 3
+  },
+  "directions": {
+    "A": 3,
+    "未分类": 6
+  },
+  "b_categories": {
+    "非B/未识别": 9
+  },
+  "evidence_levels": {
+    "B(含摘要)": 8,
+    "C(题录/片段)": 1
+  },
+  "history_status": {
+    "全新": 9
+  },
+  "ai_assisted_count": 0,
+  "human_reviewed_count": 0,
+  "note": "以上为规则建议，不含AI辅助判断，也不是人工审阅结论；human_decision 全为空。"
+}

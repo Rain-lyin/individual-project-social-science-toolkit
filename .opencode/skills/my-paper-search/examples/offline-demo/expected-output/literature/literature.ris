@@ -1,0 +1,59 @@
+TY  - JOUR
+AU  - SYN-R01 Synthetic Research Team
+TI  - Synthetic study SYN-R01: Household income growth and household consumption level
+JO  - Synthetic Journal of Household Economics (fictional)
+PY  - 2024
+UR  - https://example.invalid/synthetic/SYN-R01
+AB  - Synthetic abstract for workflow demonstration only. This fictional study examines household income growth and household consumption level using a synthetic panel dataset. The simulated association is positive; no real households or empirical data are involved.
+ID  - P0001
+ER  - 
+
+TY  - JOUR
+AU  - SYN-R02 Synthetic Research Team
+TI  - Synthetic study SYN-R02: Income distribution and household consumption structure in a fictional regional economy
+JO  - Synthetic Review of Regional Economics (fictional)
+PY  - 2023
+UR  - https://example.invalid/synthetic/SYN-R02
+AB  - Synthetic abstract for workflow demonstration only. This fictional regional panel study examines income distribution and household consumption structure. The simulated pattern suggests that income distribution differences are associated with consumption structure differences; no real regional data are used.
+ID  - P0002
+ER  - 
+
+TY  - JOUR
+AU  - SYN-R03 Synthetic Research Team
+TI  - Synthetic study SYN-R03: Digital payments and household consumption upgrading in a fictional survey
+JO  - Synthetic Journal of Digital Economy (fictional)
+PY  - 2024
+UR  - https://example.invalid/synthetic/SYN-R03
+AB  - Synthetic abstract for workflow demonstration only. This fictional household survey examines digital payment adoption and household consumption upgrading. The simulation describes a possible transaction-cost channel; no real survey respondents or empirical data are involved.
+ID  - P0003
+ER  - 
+
+TY  - JOUR
+AU  - SYN-R04 Synthetic Research Team
+TI  - Synthetic study SYN-R04: Education, culture and entertainment expenditure share as a measure of household consumption structure upgrading
+JO  - Synthetic Journal of Measurement in Consumption (fictional)
+PY  - 2022
+UR  - https://example.invalid/synthetic/SYN-R04
+AB  - Synthetic abstract for workflow demonstration only. This fictional household budget survey uses the share of education, culture and entertainment expenditure in total household consumption expenditure as a measure of household consumption structure upgrading. The simulation is illustrative and uses no real household records.
+ID  - P0004
+ER  - 
+
+TY  - JOUR
+AU  - SYN-R05 Synthetic Research Team
+TI  - Synthetic study SYN-R05: Income groups and household consumption structure: a fictional urban-rural comparison
+JO  - Synthetic Journal of Consumer Research (fictional)
+PY  - 2021
+UR  - https://example.invalid/synthetic/SYN-R05
+AB  - Synthetic abstract for workflow demonstration only. This fictional comparative study groups households by income group and compares household consumption structure. Income group is used only as a grouping variable; no causal identification of income growth is attempted. Simulated differences are illustrative only.
+ID  - P0005
+ER  - 
+
+TY  - JOUR
+AU  - SYN-R06 Synthetic Research Team
+TI  - Synthetic study SYN-R06: Corporate financial leverage and firm investment in a fictional manufacturing sector
+JO  - Synthetic Finance Letters (fictional)
+PY  - 2020
+UR  - https://example.invalid/synthetic/SYN-R06
+AB  - Synthetic abstract for workflow demonstration only. This fictional study uses firm-level balance-sheet data and investment ratios in a manufacturing sector. It does not study households, consumer expenditure, or living standards.
+ID  - P0006
+ER  - 

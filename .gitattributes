@@ -1,0 +1,3 @@
+# Protect binary fixtures (e.g., the mock CNKI PDF) from line-ending conversion
+*.pdf binary
+*.docx binary

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "ResearchRabbit Assistant",
+    "description": "A personally developed ResearchRabbit helper that exchanges standard bibliography files. Manage seed papers, export BibTeX, import ResearchRabbit CSV/BibTeX/RIS exports, deduplicate against 454 existing candidates and 8 RAG papers, expose rr_* model tools, and export reading/RAG candidate lists. No private API, cookies, or credentials are accessed."
+  }
+}

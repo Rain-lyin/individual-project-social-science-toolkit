@@ -1,0 +1,5175 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=[REDACTED] to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 73834,
+    "db_response_time_ms": 61,
+    "page": 1,
+    "per_page": 5,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works since 2015-01-01 with (household income consumption structure upgrading) in the title, abstract, or full text",
+      "x_new_oql": "get works since 2015-01-01 with (household income consumption structure upgrading) in the title, abstract, or full text",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "from_publication_date",
+            "value": "2015-01-01"
+          },
+          {
+            "column_id": "fulltext.search",
+            "value": "household income consumption structure upgrading",
+            "operator": "has"
+          }
+        ]
+      },
+      "url": "/works?filter=from_publication_date:2015-01-01,fulltext.search:household income consumption structure upgrading&per_page=5&page=1",
+      "order": "best matches first",
+      "order_default": true
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W4281808634",
+      "doi": "https://doi.org/10.1201/9781003304791-40",
+      "title": "Impact of rural residents' income on consumption upgrading: Based on the heterogeneity of household characteristics",
+      "display_name": "Impact of rural residents' income on consumption upgrading: Based on the heterogeneity of household characteristics",
+      "alternate_titles": [],
+      "relevance_score": 71.60838,
+      "publication_year": 2022,
+      "publication_date": "2022-06-09",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W4281808634",
+        "doi": "https://doi.org/10.1201/9781003304791-40"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1201/9781003304791-40",
+        "doi": "https://doi.org/10.1201/9781003304791-40",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1201/9781003304791-40",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306417945",
+          "display_name": "Computational Social Science",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Computational Social Science",
+        "raw_type": "book-chapter"
+      },
+      "parent_works": [
+        {
+          "id": "https://openalex.org/W4293082392",
+          "display_name": "Computational Social Science",
+          "link_type": "subwork"
+        }
+      ],
+      "lineage": [
+        "https://openalex.org/W4281808634",
+        "https://openalex.org/W4293082392"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "book-chapter",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5014358518",
+            "display_name": "Y.R. Li",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0005-2053-5509",
+            "observed_orcids": [
+              "https://orcid.org/0009-0005-2053-5509"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Y.R. Li",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5034350958",
+            "display_name": "Ruitong Yang",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "R. Yang",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5089912861",
+            "display_name": "Lai Thi Tuyet Lan",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "L. Lan",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5011833951",
+            "display_name": "Huiping XU",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-1301-9424",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1301-9424"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "H.M. Xu",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 0,
+      "institutions_distinct_count": 0,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 0.0,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 0,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.0,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": null,
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": "260",
+        "last_page": "268"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10446",
+        "display_name": "Income, Poverty, and Inequality",
+        "score": 0.6567000150680542,
+        "subfield": {
+          "id": "https://openalex.org/subfields/3312",
+          "display_name": "Sociology and Political Science"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/33",
+          "display_name": "Social Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/2",
+          "display_name": "Social Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10446",
+          "display_name": "Income, Poverty, and Inequality",
+          "score": 0.6567000150680542,
+          "subfield": {
+            "id": "https://openalex.org/subfields/3312",
+            "display_name": "Sociology and Political Science"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/33",
+            "display_name": "Social Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11898",
+          "display_name": "Economics of Agriculture and Food Markets",
+          "score": 0.12380000203847885,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2002",
+            "display_name": "Economics and Econometrics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/20",
+            "display_name": "Economics, Econometrics and Finance"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10517",
+          "display_name": "Financial Literacy, Pension, Retirement Analysis",
+          "score": 0.07680000364780426,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2003",
+            "display_name": "Finance"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/20",
+            "display_name": "Economics, Econometrics and Finance"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/rural-residents",
+          "display_name": "rural residents",
+          "score": 0.7789999842643738
+        },
+        {
+          "id": "https://openalex.org/keywords/consumption-upgrading",
+          "display_name": "consumption upgrading",
+          "score": 0.7770000100135803
+        },
+        {
+          "id": "https://openalex.org/keywords/household-income",
+          "display_name": "household income",
+          "score": 0.9509999752044678
+        },
+        {
+          "id": "https://openalex.org/keywords/household-heterogeneity",
+          "display_name": "household heterogeneity",
+          "score": 0.7680000066757202
+        },
+        {
+          "id": "https://openalex.org/keywords/subsistence-consumption",
+          "display_name": "subsistence consumption",
+          "score": 0.7300000190734863
+        },
+        {
+          "id": "https://openalex.org/keywords/poverty-reduction",
+          "display_name": "poverty reduction",
+          "score": 0.8690000176429749
+        },
+        {
+          "id": "https://openalex.org/keywords/older-households",
+          "display_name": "elderly households",
+          "score": 0.8199999928474426
+        },
+        {
+          "id": "https://openalex.org/keywords/family-happiness",
+          "display_name": "family happiness",
+          "score": 0.578000009059906
+        },
+        {
+          "id": "https://openalex.org/keywords/rural-consumption-market",
+          "display_name": "rural consumption market",
+          "score": 0.7490000128746033
+        },
+        {
+          "id": "https://openalex.org/keywords/consumption-structure",
+          "display_name": "consumption structure",
+          "score": 0.609000027179718
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C30772137",
+          "wikidata": "https://www.wikidata.org/wiki/Q5164762",
+          "display_name": "Consumption (sociology)",
+          "level": 2,
+          "score": 0.7152519226074219
+        },
+        {
+          "id": "https://openalex.org/C45355965",
+          "wikidata": "https://www.wikidata.org/wiki/Q1643441",
+          "display_name": "Socioeconomics",
+          "level": 1,
+          "score": 0.49870991706848145
+        },
+        {
+          "id": "https://openalex.org/C2780892066",
+          "wikidata": "https://www.wikidata.org/wiki/Q1591167",
+          "display_name": "Household income",
+          "level": 2,
+          "score": 0.4887354373931885
+        },
+        {
+          "id": "https://openalex.org/C4249254",
+          "wikidata": "https://www.wikidata.org/wiki/Q3044431",
+          "display_name": "Demographic economics",
+          "level": 1,
+          "score": 0.4188675284385681
+        },
+        {
+          "id": "https://openalex.org/C205649164",
+          "wikidata": "https://www.wikidata.org/wiki/Q1071",
+          "display_name": "Geography",
+          "level": 0,
+          "score": 0.40305253863334656
+        },
+        {
+          "id": "https://openalex.org/C144133560",
+          "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+          "display_name": "Business",
+          "level": 0,
+          "score": 0.37253284454345703
+        },
+        {
+          "id": "https://openalex.org/C162324750",
+          "wikidata": "https://www.wikidata.org/wiki/Q8134",
+          "display_name": "Economics",
+          "level": 0,
+          "score": 0.36862123012542725
+        },
+        {
+          "id": "https://openalex.org/C48824518",
+          "wikidata": "https://www.wikidata.org/wiki/Q396340",
+          "display_name": "Agricultural economics",
+          "level": 1,
+          "score": 0.3360286355018616
+        },
+        {
+          "id": "https://openalex.org/C144024400",
+          "wikidata": "https://www.wikidata.org/wiki/Q21201",
+          "display_name": "Sociology",
+          "level": 0,
+          "score": 0.11444726586341858
+        },
+        {
+          "id": "https://openalex.org/C36289849",
+          "wikidata": "https://www.wikidata.org/wiki/Q34749",
+          "display_name": "Social science",
+          "level": 1,
+          "score": 0.0454084575176239
+        },
+        {
+          "id": "https://openalex.org/C166957645",
+          "wikidata": "https://www.wikidata.org/wiki/Q23498",
+          "display_name": "Archaeology",
+          "level": 1,
+          "score": 0.0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1201/9781003304791-40",
+          "doi": "https://doi.org/10.1201/9781003304791-40",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1201/9781003304791-40",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306417945",
+            "display_name": "Computational Social Science",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Computational Social Science",
+          "raw_type": "book-chapter"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [
+        {
+          "score": 0.8928999900817871,
+          "display_name": "No poverty",
+          "id": "https://metadata.un.org/sdg/1"
+        },
+        {
+          "score": 0.7390999794006348,
+          "display_name": "Reduced inequalities",
+          "id": "https://metadata.un.org/sdg/10"
+        }
+      ],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 0,
+      "referenced_works": [],
+      "related_works": [
+        "https://openalex.org/W4293082425",
+        "https://openalex.org/W2353809209",
+        "https://openalex.org/W3172223505",
+        "https://openalex.org/W2380163541",
+        "https://openalex.org/W7131457782",
+        "https://openalex.org/W4292574905",
+        "https://openalex.org/W1496232784",
+        "https://openalex.org/W2347917409",
+        "https://openalex.org/W4407854369",
+        "https://openalex.org/W2287611344"
+      ],
+      "abstract_inverted_index": {
+        "Consumption": [
+          0
+        ],
+        "upgrading": [
+          1,
+          64,
+          197
+        ],
+        "is": [
+          2,
+          16,
+          28,
+          100,
+          149,
+          161
+        ],
+        "an": [
+          3
+        ],
+        "important": [
+          4,
+          31
+        ],
+        "means": [
+          5
+        ],
+        "to": [
+          6,
+          94,
+          134,
+          164
+        ],
+        "improve": [
+          7
+        ],
+        "the": [
+          8,
+          29,
+          34,
+          39,
+          52,
+          57,
+          62,
+          69,
+          82,
+          89,
+          103,
+          116,
+          136,
+          155,
+          175
+        ],
+        "quality": [
+          9
+        ],
+        "of": [
+          10,
+          12,
+          41,
+          56,
+          59,
+          65,
+          71,
+          84,
+          118,
+          124,
+          146,
+          158,
+          178
+        ],
+        "life": [
+          11
+        ],
+        "rural": [
+          13,
+          66,
+          85,
+          171,
+          190,
+          195
+        ],
+        "residents,": [
+          14
+        ],
+        "and": [
+          15,
+          54,
+          96,
+          121,
+          127,
+          154,
+          193
+        ],
+        "also": [
+          17
+        ],
+        "a": [
+          18,
+          131
+        ],
+        "new": [
+          19
+        ],
+        "driving": [
+          20
+        ],
+        "force": [
+          21
+        ],
+        "for": [
+          22,
+          188
+        ],
+        "China's": [
+          23
+        ],
+        "sustained": [
+          24
+        ],
+        "economic": [
+          25
+        ],
+        "growth.": [
+          26
+        ],
+        "Income": [
+          27
+        ],
+        "most": [
+          30
+        ],
+        "factor": [
+          32
+        ],
+        "affecting": [
+          33
+        ],
+        "consumption": [
+          35,
+          63,
+          83,
+          93,
+          125,
+          137,
+          144,
+          167,
+          176,
+          191,
+          196
+        ],
+        "upgrade.": [
+          36
+        ],
+        "Based": [
+          37
+        ],
+        "on": [
+          38,
+          61
+        ],
+        "data": [
+          40
+        ],
+        "China": [
+          42,
+          106
+        ],
+        "Household": [
+          43
+        ],
+        "Finance": [
+          44
+        ],
+        "Survey": [
+          45
+        ],
+        "(CHFS)": [
+          46
+        ],
+        "in": [
+          47
+        ],
+        "2017,": [
+          48
+        ],
+        "this": [
+          49
+        ],
+        "paper": [
+          50
+        ],
+        "studies": [
+          51
+        ],
+        "mechanism": [
+          53
+        ],
+        "path": [
+          55
+        ],
+        "impact": [
+          58
+        ],
+        "income": [
+          60,
+          120,
+          156
+        ],
+        "residents": [
+          67,
+          86,
+          172
+        ],
+        "from": [
+          68,
+          91
+        ],
+        "perspective": [
+          70
+        ],
+        "household": [
+          72
+        ],
+        "characteristics": [
+          73,
+          117,
+          177
+        ],
+        "heterogeneity": [
+          74
+        ],
+        "by": [
+          75
+        ],
+        "measurement": [
+          76
+        ],
+        "methods.": [
+          77
+        ],
+        "The": [
+          78,
+          142
+        ],
+        "results": [
+          79
+        ],
+        "show": [
+          80
+        ],
+        "that": [
+          81,
+          105
+        ],
+        "has": [
+          87,
+          107
+        ],
+        "realized": [
+          88
+        ],
+        "transition": [
+          90
+        ],
+        "subsistence": [
+          92
+        ],
+        "development": [
+          95
+        ],
+        "enjoyment": [
+          97,
+          180
+        ],
+        "consumption,": [
+          98
+        ],
+        "which": [
+          99
+        ],
+        "consistent": [
+          101
+        ],
+        "with": [
+          102
+        ],
+        "fact": [
+          104
+        ],
+        "fully": [
+          108,
+          152
+        ],
+        "achieved": [
+          109
+        ],
+        "poverty": [
+          110
+        ],
+        "alleviation.": [
+          111
+        ],
+        "Moreover,": [
+          112
+        ],
+        "elderly": [
+          113
+        ],
+        "families": [
+          114,
+          129,
+          148,
+          160
+        ],
+        "have": [
+          115,
+          130,
+          174
+        ],
+        "low": [
+          119
+        ],
+        "high": [
+          122
+        ],
+        "level": [
+          123
+        ],
+        "demand": [
+          126,
+          145
+        ],
+        "poor": [
+          128
+        ],
+        "higher": [
+          132
+        ],
+        "desire": [
+          133
+        ],
+        "optimize": [
+          135
+        ],
+        "structure": [
+          138
+        ],
+        "than": [
+          139
+        ],
+        "non-poor": [
+          140
+        ],
+        "families.": [
+          141
+        ],
+        "basic": [
+          143
+        ],
+        "unhappy": [
+          147
+        ],
+        "still": [
+          150
+        ],
+        "not": [
+          151,
+          162
+        ],
+        "satisfied,": [
+          153
+        ],
+        "growth": [
+          157
+        ],
+        "these": [
+          159
+        ],
+        "enough": [
+          163
+        ],
+        "affect": [
+          165
+        ],
+        "their": [
+          166
+        ],
+        "upgrading.": [
+          168
+        ],
+        "In": [
+          169
+        ],
+        "addition,": [
+          170
+        ],
+        "generally": [
+          173
+        ],
+        "valuing": [
+          179
+        ],
+        "over": [
+          181
+        ],
+        "development.": [
+          182
+        ],
+        "This": [
+          183
+        ],
+        "study": [
+          184
+        ],
+        "provides": [
+          185
+        ],
+        "empirical": [
+          186
+        ],
+        "basis": [
+          187
+        ],
+        "stimulating": [
+          189
+        ],
+        "market": [
+          192
+        ],
+        "promoting": [
+          194
+        ],
+        "policy": [
+          198
+        ],
+        "formulation.": [
+          199
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4281808634",
+      "counts_by_year": [],
+      "updated_date": "2026-12-07T08:38:52.554165",
+      "created_date": "2022-06-13T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W3202228203",
+      "doi": "https://doi.org/10.1108/caer-10-2020-0255",
+      "title": "Digital inclusive finance and rural consumption structure – evidence from Peking University digital inclusive financial index and China household finance survey",
+      "display_name": "Digital inclusive finance and rural consumption structure – evidence from Peking University digital inclusive financial index and China household finance survey",
+      "alternate_titles": [],
+      "relevance_score": 69.45163,
+      "publication_year": 2021,
+      "publication_date": "2021-09-27",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W3202228203",
+        "doi": "https://doi.org/10.1108/caer-10-2020-0255",
+        "mag": "3202228203"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1108/caer-10-2020-0255",
+        "doi": "https://doi.org/10.1108/caer-10-2020-0255",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1108/caer-10-2020-0255",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S171031257",
+          "display_name": "China Agricultural Economic Review",
+          "issn_l": "1756-137X",
+          "issn": [
+            "1756-137X",
+            "1756-1388"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "abdc-b",
+            "cwts-core",
+            "jufo-1",
+            "norway-1",
+            "poland-70",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319811",
+          "host_organization_name": "Emerald Publishing Limited",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319811"
+          ],
+          "host_organization_lineage_names": [
+            "Emerald Publishing Limited"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "China Agricultural Economic Review",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W3202228203"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5101193350",
+            "display_name": "Chuanjiang Yu",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I24185976",
+              "display_name": "Sichuan University",
+              "ror": "https://ror.org/011ashp19",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I24185976"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Chuanjiang Yu",
+          "raw_affiliation_strings": [
+            "School of Economics, Sichuan University, Chengdu, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Economics, Sichuan University, Chengdu, China",
+              "institution_ids": [
+                "https://openalex.org/I24185976"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5054872421",
+            "display_name": "Nan Jia",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3895-2464",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3895-2464"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I24185976",
+              "display_name": "Sichuan University",
+              "ror": "https://ror.org/011ashp19",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I24185976"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Nan Jia",
+          "raw_affiliation_strings": [
+            "School of Economics, Sichuan University, Chengdu, China"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-3895-2464",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Economics, Sichuan University, Chengdu, China",
+              "institution_ids": [
+                "https://openalex.org/I24185976"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5100461983",
+            "display_name": "Wenqi Li",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0433-4177",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0433-4177",
+              "https://orcid.org/0009-0003-2604-3340",
+              "https://orcid.org/0000-0002-3434-0332"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I24185976",
+              "display_name": "Sichuan University",
+              "ror": "https://ror.org/011ashp19",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I24185976"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Wenqi Li",
+          "raw_affiliation_strings": [
+            "School of Economics, Sichuan University, Chengdu, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Economics, Sichuan University, Chengdu, China",
+              "institution_ids": [
+                "https://openalex.org/I24185976"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5008111914",
+            "display_name": "Rui Ting Wu",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-7910-6614",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7910-6614"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I24185976",
+              "display_name": "Sichuan University",
+              "ror": "https://ror.org/011ashp19",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I24185976"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Rui Wu",
+          "raw_affiliation_strings": [
+            "School of Economics, Sichuan University, Chengdu, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Economics, Sichuan University, Chengdu, China",
+              "institution_ids": [
+                "https://openalex.org/I24185976"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5054872421"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I24185976"
+      ],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 17.0027,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 267,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.9921872,
+        "is_in_top_1_percent": true,
+        "is_in_top_10_percent": true
+      },
+      "cited_by_percentile_year": {
+        "min": 99,
+        "max": 100
+      },
+      "biblio": {
+        "volume": "14",
+        "issue": "1",
+        "first_page": "165",
+        "last_page": "183"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10987",
+        "display_name": "Microfinance and Financial Inclusion",
+        "score": 0.7631999850273132,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2002",
+          "display_name": "Economics and Econometrics"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/20",
+          "display_name": "Economics, Econometrics and Finance"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/2",
+          "display_name": "Social Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10987",
+          "display_name": "Microfinance and Financial Inclusion",
+          "score": 0.7631999850273132,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2002",
+            "display_name": "Economics and Econometrics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/20",
+            "display_name": "Economics, Econometrics and Finance"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11995",
+          "display_name": "FinTech, Crowdfunding, Digital Finance",
+          "score": 0.22179999947547913,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1404",
+            "display_name": "Management Information Systems"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13867",
+          "display_name": "Economic Growth and Development",
+          "score": 0.003599999938160181,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2002",
+            "display_name": "Economics and Econometrics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/20",
+            "display_name": "Economics, Econometrics and Finance"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/digital-financial-inclusion",
+          "display_name": "digital financial inclusion",
+          "score": 0.9789999723434448
+        },
+        {
+          "id": "https://openalex.org/keywords/rural-household-consumption",
+          "display_name": "rural household consumption",
+          "score": 0.8180000185966492
+        },
+        {
+          "id": "https://openalex.org/keywords/consumption-structure-upgrading",
+          "display_name": "consumption structure upgrading",
+          "score": 0.9010000228881836
+        },
+        {
+          "id": "https://openalex.org/keywords/intergenerational-digital-divide",
+          "display_name": "intergenerational digital divide",
+          "score": 0.7570000290870667
+        },
+        {
+          "id": "https://openalex.org/keywords/age-heterogeneity",
+          "display_name": "age heterogeneity",
+          "score": 0.9169999957084656
+        },
+        {
+          "id": "https://openalex.org/keywords/liquidity-constraints",
+          "display_name": "liquidity constraints",
+          "score": 0.6060000061988831
+        },
+        {
+          "id": "https://openalex.org/keywords/payment-methods",
+          "display_name": "payment methods",
+          "score": 0.8320000171661377
+        },
+        {
+          "id": "https://openalex.org/keywords/rural-china",
+          "display_name": "rural China",
+          "score": 0.6759999990463257
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C30772137",
+          "wikidata": "https://www.wikidata.org/wiki/Q5164762",
+          "display_name": "Consumption (sociology)",
+          "level": 2,
+          "score": 0.6399993300437927
+        },
+        {
+          "id": "https://openalex.org/C166866094",
+          "wikidata": "https://www.wikidata.org/wiki/Q1307251",
+          "display_name": "Tobit model",
+          "level": 2,
+          "score": 0.6129603385925293
+        },
+        {
+          "id": "https://openalex.org/C2777382242",
+          "wikidata": "https://www.wikidata.org/wiki/Q6017816",
+          "display_name": "Index (typography)",
+          "level": 2,
+          "score": 0.5900900959968567
+        },
+        {
+          "id": "https://openalex.org/C10138342",
+          "wikidata": "https://www.wikidata.org/wiki/Q43015",
+          "display_name": "Finance",
+          "level": 1,
+          "score": 0.5457446575164795
+        },
+        {
+          "id": "https://openalex.org/C191935318",
+          "wikidata": "https://www.wikidata.org/wiki/Q148",
+          "display_name": "China",
+          "level": 2,
+          "score": 0.5063091516494751
+        },
+        {
+          "id": "https://openalex.org/C162324750",
+          "wikidata": "https://www.wikidata.org/wiki/Q8134",
+          "display_name": "Economics",
+          "level": 0,
+          "score": 0.4994504451751709
+        },
+        {
+          "id": "https://openalex.org/C162144332",
+          "wikidata": "https://www.wikidata.org/wiki/Q1665305",
+          "display_name": "Instrumental variable",
+          "level": 2,
+          "score": 0.46798229217529297
+        },
+        {
+          "id": "https://openalex.org/C129047720",
+          "wikidata": "https://www.wikidata.org/wiki/Q175185",
+          "display_name": "Rural area",
+          "level": 2,
+          "score": 0.45974403619766235
+        },
+        {
+          "id": "https://openalex.org/C2779251847",
+          "wikidata": "https://www.wikidata.org/wiki/Q60852",
+          "display_name": "Financial inclusion",
+          "level": 3,
+          "score": 0.45445916056632996
+        },
+        {
+          "id": "https://openalex.org/C177033891",
+          "wikidata": "https://www.wikidata.org/wiki/Q5164722",
+          "display_name": "Consumer spending",
+          "level": 3,
+          "score": 0.44652819633483887
+        },
+        {
+          "id": "https://openalex.org/C198477413",
+          "wikidata": "https://www.wikidata.org/wiki/Q7647069",
+          "display_name": "Survey data collection",
+          "level": 2,
+          "score": 0.4331343173980713
+        },
+        {
+          "id": "https://openalex.org/C144133560",
+          "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+          "display_name": "Business",
+          "level": 0,
+          "score": 0.3644181191921234
+        },
+        {
+          "id": "https://openalex.org/C139043278",
+          "wikidata": "https://www.wikidata.org/wiki/Q837171",
+          "display_name": "Financial services",
+          "level": 2,
+          "score": 0.3520212173461914
+        },
+        {
+          "id": "https://openalex.org/C50522688",
+          "wikidata": "https://www.wikidata.org/wiki/Q189833",
+          "display_name": "Economic growth",
+          "level": 1,
+          "score": 0.3307154178619385
+        },
+        {
+          "id": "https://openalex.org/C149782125",
+          "wikidata": "https://www.wikidata.org/wiki/Q160039",
+          "display_name": "Econometrics",
+          "level": 1,
+          "score": 0.11904579401016235
+        },
+        {
+          "id": "https://openalex.org/C144024400",
+          "wikidata": "https://www.wikidata.org/wiki/Q21201",
+          "display_name": "Sociology",
+          "level": 0,
+          "score": 0.09935888648033142
+        },
+        {
+          "id": "https://openalex.org/C205649164",
+          "wikidata": "https://www.wikidata.org/wiki/Q1071",
+          "display_name": "Geography",
+          "level": 0,
+          "score": 0.08979815244674683
+        },
+        {
+          "id": "https://openalex.org/C139719470",
+          "wikidata": "https://www.wikidata.org/wiki/Q39680",
+          "display_name": "Macroeconomics",
+          "level": 1,
+          "score": 0.07755285501480103
+        },
+        {
+          "id": "https://openalex.org/C195742910",
+          "wikidata": "https://www.wikidata.org/wiki/Q176494",
+          "display_name": "Recession",
+          "level": 2,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C36289849",
+          "wikidata": "https://www.wikidata.org/wiki/Q34749",
+          "display_name": "Social science",
+          "level": 1,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C105795698",
+          "wikidata": "https://www.wikidata.org/wiki/Q12483",
+          "display_name": "Statistics",
+          "level": 1,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C33923547",
+          "wikidata": "https://www.wikidata.org/wiki/Q395",
+          "display_name": "Mathematics",
+          "level": 0,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C166957645",
+          "wikidata": "https://www.wikidata.org/wiki/Q23498",
+          "display_name": "Archaeology",
+          "level": 1,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C142724271",
+          "wikidata": "https://www.wikidata.org/wiki/Q7208",
+          "display_name": "Pathology",
+          "level": 1,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C136764020",
+          "wikidata": "https://www.wikidata.org/wiki/Q466",
+          "display_name": "World Wide Web",
+          "level": 1,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C71924100",
+          "wikidata": "https://www.wikidata.org/wiki/Q11190",
+          "display_name": "Medicine",
+          "level": 0,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C41008148",
+          "wikidata": "https://www.wikidata.org/wiki/Q21198",
+          "display_name": "Computer science",
+          "level": 0,
+          "score": 0.0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1108/caer-10-2020-0255",
+          "doi": "https://doi.org/10.1108/caer-10-2020-0255",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1108/caer-10-2020-0255",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S171031257",
+            "display_name": "China Agricultural Economic Review",
+            "issn_l": "1756-137X",
+            "issn": [
+              "1756-137X",
+              "1756-1388"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "abdc-b",
+              "cwts-core",
+              "jufo-1",
+              "norway-1",
+              "poland-70",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310319811",
+            "host_organization_name": "Emerald Publishing Limited",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310319811"
+            ],
+            "host_organization_lineage_names": [
+              "Emerald Publishing Limited"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "China Agricultural Economic Review",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [
+        {
+          "score": 0.7578999996185303,
+          "display_name": "Reduced inequalities",
+          "id": "https://metadata.un.org/sdg/10"
+        },
+        {
+          "score": 0.666700005531311,
+          "display_name": "No poverty",
+          "id": "https://metadata.un.org/sdg/1"
+        }
+      ],
+      "study_designs": [
+        {
+          "display_name": "Observational Study",
+          "id": "https://openalex.org/study-designs/observational-study"
+        }
+      ],
+      "awards": [
+        {
+          "id": "https://openalex.org/G2155158691",
+          "display_name": null,
+          "funder_award_id": "YJ201970",
+          "funder_id": "https://openalex.org/F4320322990",
+          "funder_display_name": "Sichuan University"
+        },
+        {
+          "id": "https://openalex.org/G2694915500",
+          "display_name": null,
+          "funder_award_id": "YJ201970",
+          "funder_id": "https://openalex.org/F4320335787",
+          "funder_display_name": "Fundamental Research Funds for the Central Universities"
+        },
+        {
+          "id": "https://openalex.org/G5862208466",
+          "display_name": null,
+          "funder_award_id": "2021CXC13",
+          "funder_id": "https://openalex.org/F4320322990",
+          "funder_display_name": "Sichuan University"
+        }
+      ],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320322990",
+          "display_name": "Sichuan University",
+          "ror": "https://ror.org/011ashp19"
+        },
+        {
+          "id": "https://openalex.org/F4320335787",
+          "display_name": "Fundamental Research Funds for the Central Universities",
+          "ror": null
+        }
+      ],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 12,
+      "referenced_works": [
+        "https://openalex.org/W279871603",
+        "https://openalex.org/W1912888988",
+        "https://openalex.org/W2030691535",
+        "https://openalex.org/W2041298433",
+        "https://openalex.org/W2069302951",
+        "https://openalex.org/W2107554903",
+        "https://openalex.org/W2373621131",
+        "https://openalex.org/W2770243766",
+        "https://openalex.org/W2793072408",
+        "https://openalex.org/W2954817769",
+        "https://openalex.org/W2973338680",
+        "https://openalex.org/W3206724965"
+      ],
+      "related_works": [
+        "https://openalex.org/W4409958700",
+        "https://openalex.org/W7171517991",
+        "https://openalex.org/W7126106861",
+        "https://openalex.org/W4411593251",
+        "https://openalex.org/W4400340114",
+        "https://openalex.org/W4297687870",
+        "https://openalex.org/W4399742091",
+        "https://openalex.org/W4285200486",
+        "https://openalex.org/W4413274845",
+        "https://openalex.org/W7167488416"
+      ],
+      "abstract_inverted_index": {
+        "Purpose": [
+          0
+        ],
+        "This": [
+          1
+        ],
+        "paper": [
+          2,
+          242
+        ],
+        "examines": [
+          3,
+          243
+        ],
+        "the": [
+          4,
+          18,
+          21,
+          28,
+          53,
+          72,
+          79,
+          98,
+          106,
+          121,
+          124,
+          132,
+          145,
+          156,
+          192,
+          211,
+          221,
+          232,
+          244,
+          258,
+          261,
+          268,
+          296,
+          308,
+          315,
+          318,
+          327,
+          333,
+          356,
+          364,
+          382,
+          394,
+          404,
+          415,
+          429,
+          444,
+          451,
+          455,
+          461,
+          466,
+          469
+        ],
+        "impact": [
+          5,
+          19,
+          245,
+          259
+        ],
+        "and": [
+          6,
+          40,
+          140,
+          182,
+          198,
+          237,
+          246,
+          280,
+          304,
+          343,
+          348,
+          388,
+          400,
+          463
+        ],
+        "mechanism": [
+          7,
+          80,
+          247
+        ],
+        "of": [
+          8,
+          20,
+          23,
+          30,
+          46,
+          56,
+          74,
+          81,
+          100,
+          108,
+          123,
+          149,
+          165,
+          173,
+          185,
+          194,
+          248,
+          260,
+          263,
+          270,
+          298,
+          301,
+          335,
+          358,
+          366,
+          396,
+          407,
+          417,
+          431,
+          438,
+          446,
+          468,
+          478
+        ],
+        "China's": [
+          9,
+          249
+        ],
+        "digital": [
+          10,
+          24,
+          59,
+          82,
+          101,
+          174,
+          195,
+          212,
+          250,
+          264,
+          288,
+          328,
+          359,
+          385,
+          411,
+          425,
+          457
+        ],
+        "inclusive": [
+          11,
+          25,
+          60,
+          83,
+          102,
+          175,
+          196,
+          213,
+          251,
+          265,
+          289,
+          329,
+          360,
+          386,
+          412,
+          426,
+          458
+        ],
+        "finance": [
+          12,
+          26,
+          61,
+          84,
+          103,
+          214,
+          252,
+          266,
+          290,
+          330,
+          361,
+          387,
+          413,
+          427,
+          459
+        ],
+        "on": [
+          13,
+          27,
+          144,
+          191,
+          231,
+          253,
+          267,
+          307,
+          314,
+          381
+        ],
+        "rural": [
+          14,
+          31,
+          63,
+          87,
+          109,
+          222,
+          233,
+          254,
+          271,
+          302,
+          336,
+          367,
+          389,
+          398,
+          408,
+          418,
+          432,
+          447
+        ],
+        "consumption": [
+          15,
+          33,
+          66,
+          88,
+          110,
+          236,
+          255,
+          273,
+          299,
+          334,
+          368,
+          390,
+          399,
+          419,
+          433,
+          448
+        ],
+        "upgrade.": [
+          16,
+          256
+        ],
+        "First,": [
+          17,
+          257
+        ],
+        "development": [
+          22,
+          193,
+          262
+        ],
+        "upgrading": [
+          29,
+          105,
+          269,
+          363,
+          430,
+          445
+        ],
+        "household": [
+          32,
+          272
+        ],
+        "structure": [
+          34,
+          107,
+          274,
+          300,
+          365,
+          449
+        ],
+        "is": [
+          35,
+          69,
+          90,
+          128,
+          168,
+          199,
+          275,
+          285,
+          291,
+          310,
+          437
+        ],
+        "to": [
+          36,
+          52,
+          71,
+          91,
+          96,
+          111,
+          276,
+          354,
+          369,
+          442,
+          471,
+          481
+        ],
+        "be": [
+          37,
+          92,
+          117,
+          277,
+          375,
+          482
+        ],
+        "theoretically": [
+          38,
+          278
+        ],
+        "analyzed": [
+          39,
+          279
+        ],
+        "empirically": [
+          41,
+          281
+        ],
+        "tested.": [
+          42,
+          282
+        ],
+        "Secondly,": [
+          43,
+          283
+        ],
+        "in": [
+          44,
+          85,
+          104,
+          219,
+          294,
+          362
+        ],
+        "terms": [
+          45
+        ],
+        "heterogeneity": [
+          47,
+          55,
+          479
+        ],
+        "analysis,": [
+          48
+        ],
+        "it": [
+          49,
+          284,
+          436
+        ],
+        "pays": [
+          50
+        ],
+        "attention": [
+          51
+        ],
+        "age": [
+          54,
+          292
+        ],
+        "users": [
+          57
+        ],
+        "that": [
+          58,
+          210,
+          287,
+          313,
+          326
+        ],
+        "influencing": [
+          62
+        ],
+        "residents'": [
+          64
+        ],
+        "developmental": [
+          65,
+          113,
+          224,
+          371
+        ],
+        "upgrade,": [
+          67
+        ],
+        "which": [
+          68
+        ],
+        "related": [
+          70
+        ],
+        "issue": [
+          73
+        ],
+        "intergenerational": [
+          75,
+          319
+        ],
+        "“digital": [
+          76,
+          320
+        ],
+        "gap”.": [
+          77,
+          321
+        ],
+        "Thirdly,": [
+          78,
+          322
+        ],
+        "promoting": [
+          86,
+          220,
+          295
+        ],
+        "upgrade": [
+          89,
+          297,
+          416
+        ],
+        "investigated.": [
+          93
+        ],
+        "Finally,": [
+          94,
+          352
+        ],
+        "how": [
+          95,
+          353
+        ],
+        "promote": [
+          97,
+          355,
+          414,
+          428
+        ],
+        "role": [
+          99,
+          218,
+          357
+        ],
+        "a": [
+          112,
+          216,
+          370
+        ],
+        "demand": [
+          114,
+          372
+        ],
+        "level": [
+          115,
+          373,
+          395,
+          423
+        ],
+        "will": [
+          116,
+          374
+        ],
+        "showed.": [
+          118,
+          376
+        ],
+        "Design/methodology/approach": [
+          119
+        ],
+        "From": [
+          120
+        ],
+        "perspective": [
+          122
+        ],
+        "micro-household,": [
+          125
+        ],
+        "this": [
+          126,
+          241,
+          475
+        ],
+        "study": [
+          127,
+          443
+        ],
+        "conducted": [
+          129
+        ],
+        "by": [
+          130,
+          202
+        ],
+        "using": [
+          131
+        ],
+        "instrumental": [
+          133,
+          171
+        ],
+        "variable": [
+          134,
+          172
+        ],
+        "(IV)": [
+          135
+        ],
+        "method,": [
+          136
+        ],
+        "with": [
+          137,
+          155
+        ],
+        "2SLS": [
+          138
+        ],
+        "model": [
+          139
+        ],
+        "IV-Tobit": [
+          141
+        ],
+        "model,": [
+          142
+        ],
+        "based": [
+          143
+        ],
+        "matched": [
+          146
+        ],
+        "city-level": [
+          147
+        ],
+        "data": [
+          148
+        ],
+        "Digital": [
+          150
+        ],
+        "Inclusive": [
+          151
+        ],
+        "Financial": [
+          152,
+          159
+        ],
+        "Index": [
+          153
+        ],
+        "(DIFI)": [
+          154
+        ],
+        "Chinese": [
+          157
+        ],
+        "Household": [
+          158
+        ],
+        "Survey": [
+          160
+        ],
+        "(CHFS).": [
+          161
+        ],
+        "“The": [
+          162
+        ],
+        "relief": [
+          163
+        ],
+        "degree": [
+          164
+        ],
+        "land": [
+          166
+        ],
+        "surface”": [
+          167
+        ],
+        "an": [
+          169
+        ],
+        "ideal": [
+          170
+        ],
+        "finance,": [
+          176,
+          197
+        ],
+        "for": [
+          177,
+          317
+        ],
+        "including": [
+          178
+        ],
+        "regional": [
+          179,
+          186
+        ],
+        "altitude": [
+          180
+        ],
+        "difference": [
+          181
+        ],
+        "terrain": [
+          183
+        ],
+        "factors": [
+          184
+        ],
+        "area,": [
+          187
+        ],
+        "has": [
+          188,
+          227,
+          401
+        ],
+        "theoretical": [
+          189,
+          440
+        ],
+        "influence": [
+          190
+        ],
+        "not": [
+          200,
+          402
+        ],
+        "affected": [
+          201
+        ],
+        "other": [
+          203
+        ],
+        "economic": [
+          204
+        ],
+        "variables.": [
+          205
+        ],
+        "Findings": [
+          206
+        ],
+        "The": [
+          207,
+          378
+        ],
+        "conclusions": [
+          208,
+          324
+        ],
+        "show": [
+          209
+        ],
+        "plays": [
+          215
+        ],
+        "significant": [
+          217,
+          229
+        ],
+        "households'": [
+          223,
+          234
+        ],
+        "consumption,": [
+          225
+        ],
+        "but": [
+          226
+        ],
+        "no": [
+          228
+        ],
+        "effect": [
+          230,
+          306
+        ],
+        "survival-type": [
+          235
+        ],
+        "hedonistic": [
+          238
+        ],
+        "consumption.": [
+          239,
+          409
+        ],
+        "Furthermore,": [
+          240
+        ],
+        "discovered": [
+          286
+        ],
+        "heterogeneous": [
+          293
+        ],
+        "household,": [
+          303
+        ],
+        "its": [
+          305
+        ],
+        "elderly": [
+          309,
+          462,
+          470
+        ],
+        "weaker": [
+          311
+        ],
+        "than": [
+          312
+        ],
+        "young": [
+          316
+        ],
+        "these": [
+          323
+        ],
+        "reveal": [
+          325
+        ],
+        "does": [
+          331
+        ],
+        "affect": [
+          332
+        ],
+        "residents": [
+          337
+        ],
+        "through": [
+          338
+        ],
+        "three": [
+          339
+        ],
+        "mechanisms:": [
+          340
+        ],
+        "increasing": [
+          341
+        ],
+        "income": [
+          342
+        ],
+        "wealth,": [
+          344
+        ],
+        "easing": [
+          345
+        ],
+        "liquidity": [
+          346
+        ],
+        "constraints": [
+          347
+        ],
+        "facilitating": [
+          349
+        ],
+        "payment": [
+          350
+        ],
+        "methods.": [
+          351
+        ],
+        "Originality/value": [
+          377
+        ],
+        "current": [
+          379,
+          456
+        ],
+        "research": [
+          380
+        ],
+        "relationship": [
+          383
+        ],
+        "between": [
+          384
+        ],
+        "only": [
+          391
+        ],
+        "stays": [
+          392
+        ],
+        "at": [
+          393
+        ],
+        "total": [
+          397
+        ],
+        "stressed": [
+          403
+        ],
+        "structural": [
+          405
+        ],
+        "problems": [
+          406
+        ],
+        "Can": [
+          410,
+          454
+        ],
+        "structure?": [
+          420,
+          434
+        ],
+        "To": [
+          421
+        ],
+        "what": [
+          422
+        ],
+        "can": [
+          424
+        ],
+        "Therefore,": [
+          435
+        ],
+        "great": [
+          439
+        ],
+        "value": [
+          441
+        ],
+        "from": [
+          450
+        ],
+        "micro": [
+          452
+        ],
+        "level.": [
+          453
+        ],
+        "benefit": [
+          460
+        ],
+        "help": [
+          464
+        ],
+        "break": [
+          465
+        ],
+        "vulnerability": [
+          467
+        ],
+        "enjoy": [
+          472
+        ],
+        "finance?": [
+          473
+        ],
+        "In": [
+          474
+        ],
+        "regard,": [
+          476
+        ],
+        "evidence": [
+          477
+        ],
+        "remains": [
+          480
+        ],
+        "provided.": [
+          483
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3202228203",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 68
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 83
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 59
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 42
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 15
+        }
+      ],
+      "updated_date": "2026-12-29T07:05:21.630693",
+      "created_date": "2021-10-11T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W2567905504",
+      "doi": "https://doi.org/10.1142/s0217590817400239",
+      "title": "INCOME INEQUALITY, HOUSEHOLD CONSUMPTION AND CO2 EMISSIONS IN CHINA",
+      "display_name": "INCOME INEQUALITY, HOUSEHOLD CONSUMPTION AND CO2 EMISSIONS IN CHINA",
+      "alternate_titles": [],
+      "relevance_score": 68.28978,
+      "publication_year": 2017,
+      "publication_date": "2017-04-28",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W2567905504",
+        "doi": "https://doi.org/10.1142/s0217590817400239",
+        "mag": "2567905504"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1142/s0217590817400239",
+        "doi": "https://doi.org/10.1142/s0217590817400239",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1142/s0217590817400239",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S62126747",
+          "display_name": "The Singapore Economic Review",
+          "issn_l": "0217-5908",
+          "issn": [
+            "0217-5908",
+            "1793-6837"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "abdc-b",
+            "anvur-scientific",
+            "cwts-core",
+            "jufo-1",
+            "norway-1",
+            "poland-40",
+            "russia-white-list-2",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319815",
+          "host_organization_name": "World Scientific",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319815"
+          ],
+          "host_organization_lineage_names": [
+            "World Scientific"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "The Singapore Economic Review",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2567905504"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5101959953",
+            "display_name": "Lin Guo",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0898-7546",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0898-7546"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I146563203",
+              "display_name": "University of International Business and Economics",
+              "ror": "https://ror.org/05khqpb71",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I146563203"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "LIN GUO",
+          "raw_affiliation_strings": [
+            "School of International Trade and Economics, University of International Business and Economics, No. 10, Huixin Dongjie, Chaoyang District Beijing 100029, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of International Trade and Economics, University of International Business and Economics, No. 10, Huixin Dongjie, Chaoyang District Beijing 100029, China",
+              "institution_ids": [
+                "https://openalex.org/I146563203"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5101959953"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I146563203"
+      ],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 4.563,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 28,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.94443322,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": true
+      },
+      "cited_by_percentile_year": {
+        "min": 90,
+        "max": 91
+      },
+      "biblio": {
+        "volume": "62",
+        "issue": "02",
+        "first_page": "531",
+        "last_page": "553"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10438",
+        "display_name": "Energy, Environment, Economic Growth",
+        "score": 0.9990000128746033,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2002",
+          "display_name": "Economics and Econometrics"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/20",
+          "display_name": "Economics, Econometrics and Finance"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/2",
+          "display_name": "Social Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10438",
+          "display_name": "Energy, Environment, Economic Growth",
+          "score": 0.9990000128746033,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2002",
+            "display_name": "Economics and Econometrics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/20",
+            "display_name": "Economics, Econometrics and Finance"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10471",
+          "display_name": "Climate Change Policy and Economics",
+          "score": 0.0003000000142492354,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2002",
+            "display_name": "Economics and Econometrics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/20",
+            "display_name": "Economics, Econometrics and Finance"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12617",
+          "display_name": "Energy, Environment, and Transportation Policies",
+          "score": 9.999999747378752e-05,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2105",
+            "display_name": "Renewable Energy, Sustainability and the Environment"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/21",
+            "display_name": "Energy"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/income-inequality",
+          "display_name": "income inequality",
+          "score": 0.9919999837875366
+        },
+        {
+          "id": "https://openalex.org/keywords/household-consumption",
+          "display_name": "household consumption",
+          "score": 0.9610000252723694
+        },
+        {
+          "id": "https://openalex.org/keywords/co2-emissions",
+          "display_name": "CO2 emissions",
+          "score": 0.9959999918937683
+        },
+        {
+          "id": "https://openalex.org/keywords/household-income-disparities",
+          "display_name": "household income disparities",
+          "score": 0.7630000114440918
+        },
+        {
+          "id": "https://openalex.org/keywords/consumption-structure",
+          "display_name": "consumption structure",
+          "score": 0.8259999752044678
+        },
+        {
+          "id": "https://openalex.org/keywords/industrial-upgrading",
+          "display_name": "industrial upgrading",
+          "score": 0.753000020980835
+        },
+        {
+          "id": "https://openalex.org/keywords/energy-consumption",
+          "display_name": "energy consumption",
+          "score": 0.6850000023841858
+        },
+        {
+          "id": "https://openalex.org/keywords/energy-efficient-technologies",
+          "display_name": "energy-saving technologies",
+          "score": 0.625
+        },
+        {
+          "id": "https://openalex.org/keywords/china",
+          "display_name": "China",
+          "score": 0.45100000500679016
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C162324750",
+          "wikidata": "https://www.wikidata.org/wiki/Q8134",
+          "display_name": "Economics",
+          "level": 0,
+          "score": 0.7386029958724976
+        },
+        {
+          "id": "https://openalex.org/C30772137",
+          "wikidata": "https://www.wikidata.org/wiki/Q5164762",
+          "display_name": "Consumption (sociology)",
+          "level": 2,
+          "score": 0.6739067435264587
+        },
+        {
+          "id": "https://openalex.org/C160443848",
+          "wikidata": "https://www.wikidata.org/wiki/Q45918",
+          "display_name": "Per capita income",
+          "level": 2,
+          "score": 0.5265443921089172
+        },
+        {
+          "id": "https://openalex.org/C127598652",
+          "wikidata": "https://www.wikidata.org/wiki/Q558635",
+          "display_name": "Per capita",
+          "level": 3,
+          "score": 0.525501012802124
+        },
+        {
+          "id": "https://openalex.org/C6422946",
+          "wikidata": "https://www.wikidata.org/wiki/Q857354",
+          "display_name": "Panel data",
+          "level": 2,
+          "score": 0.5124531388282776
+        },
+        {
+          "id": "https://openalex.org/C513380476",
+          "wikidata": "https://www.wikidata.org/wiki/Q5055020",
+          "display_name": "Economic inequality",
+          "level": 3,
+          "score": 0.5116384625434875
+        },
+        {
+          "id": "https://openalex.org/C45555294",
+          "wikidata": "https://www.wikidata.org/wiki/Q28113351",
+          "display_name": "Inequality",
+          "level": 2,
+          "score": 0.5047053098678589
+        },
+        {
+          "id": "https://openalex.org/C162748667",
+          "wikidata": "https://www.wikidata.org/wiki/Q683131",
+          "display_name": "Generalized method of moments",
+          "level": 3,
+          "score": 0.4904477298259735
+        },
+        {
+          "id": "https://openalex.org/C2780165032",
+          "wikidata": "https://www.wikidata.org/wiki/Q16869822",
+          "display_name": "Energy consumption",
+          "level": 2,
+          "score": 0.48966315388679504
+        },
+        {
+          "id": "https://openalex.org/C191935318",
+          "wikidata": "https://www.wikidata.org/wiki/Q148",
+          "display_name": "China",
+          "level": 2,
+          "score": 0.4837651252746582
+        },
+        {
+          "id": "https://openalex.org/C48824518",
+          "wikidata": "https://www.wikidata.org/wiki/Q396340",
+          "display_name": "Agricultural economics",
+          "level": 1,
+          "score": 0.43852126598358154
+        },
+        {
+          "id": "https://openalex.org/C2780892066",
+          "wikidata": "https://www.wikidata.org/wiki/Q1591167",
+          "display_name": "Household income",
+          "level": 2,
+          "score": 0.43794721364974976
+        },
+        {
+          "id": "https://openalex.org/C27548731",
+          "wikidata": "https://www.wikidata.org/wiki/Q88272",
+          "display_name": "Investment (military)",
+          "level": 3,
+          "score": 0.43360668420791626
+        },
+        {
+          "id": "https://openalex.org/C96250715",
+          "wikidata": "https://www.wikidata.org/wiki/Q965330",
+          "display_name": "Estimation",
+          "level": 2,
+          "score": 0.4264237582683563
+        },
+        {
+          "id": "https://openalex.org/C4249254",
+          "wikidata": "https://www.wikidata.org/wiki/Q3044431",
+          "display_name": "Demographic economics",
+          "level": 1,
+          "score": 0.33211493492126465
+        },
+        {
+          "id": "https://openalex.org/C149782125",
+          "wikidata": "https://www.wikidata.org/wiki/Q160039",
+          "display_name": "Econometrics",
+          "level": 1,
+          "score": 0.2881225347518921
+        },
+        {
+          "id": "https://openalex.org/C33923547",
+          "wikidata": "https://www.wikidata.org/wiki/Q395",
+          "display_name": "Mathematics",
+          "level": 0,
+          "score": 0.08214396238327026
+        },
+        {
+          "id": "https://openalex.org/C205649164",
+          "wikidata": "https://www.wikidata.org/wiki/Q1071",
+          "display_name": "Geography",
+          "level": 0,
+          "score": 0.06980293989181519
+        },
+        {
+          "id": "https://openalex.org/C187736073",
+          "wikidata": "https://www.wikidata.org/wiki/Q2920921",
+          "display_name": "Management",
+          "level": 1,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C149923435",
+          "wikidata": "https://www.wikidata.org/wiki/Q37732",
+          "display_name": "Demography",
+          "level": 1,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C134306372",
+          "wikidata": "https://www.wikidata.org/wiki/Q7754",
+          "display_name": "Mathematical analysis",
+          "level": 1,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C2908647359",
+          "wikidata": "https://www.wikidata.org/wiki/Q2625603",
+          "display_name": "Population",
+          "level": 2,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C94625758",
+          "wikidata": "https://www.wikidata.org/wiki/Q7163",
+          "display_name": "Politics",
+          "level": 2,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C199539241",
+          "wikidata": "https://www.wikidata.org/wiki/Q7748",
+          "display_name": "Law",
+          "level": 1,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C86803240",
+          "wikidata": "https://www.wikidata.org/wiki/Q420",
+          "display_name": "Biology",
+          "level": 0,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C17744445",
+          "wikidata": "https://www.wikidata.org/wiki/Q36442",
+          "display_name": "Political science",
+          "level": 0,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C144024400",
+          "wikidata": "https://www.wikidata.org/wiki/Q21201",
+          "display_name": "Sociology",
+          "level": 0,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C18903297",
+          "wikidata": "https://www.wikidata.org/wiki/Q7150",
+          "display_name": "Ecology",
+          "level": 1,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C36289849",
+          "wikidata": "https://www.wikidata.org/wiki/Q34749",
+          "display_name": "Social science",
+          "level": 1,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C166957645",
+          "wikidata": "https://www.wikidata.org/wiki/Q23498",
+          "display_name": "Archaeology",
+          "level": 1,
+          "score": 0.0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1142/s0217590817400239",
+          "doi": "https://doi.org/10.1142/s0217590817400239",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1142/s0217590817400239",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S62126747",
+            "display_name": "The Singapore Economic Review",
+            "issn_l": "0217-5908",
+            "issn": [
+              "0217-5908",
+              "1793-6837"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "abdc-b",
+              "anvur-scientific",
+              "cwts-core",
+              "jufo-1",
+              "norway-1",
+              "poland-40",
+              "russia-white-list-2",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310319815",
+            "host_organization_name": "World Scientific",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310319815"
+            ],
+            "host_organization_lineage_names": [
+              "World Scientific"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "The Singapore Economic Review",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [
+        {
+          "score": 0.9786999821662903,
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
+        },
+        {
+          "score": 0.7578999996185303,
+          "display_name": "Reduced inequalities",
+          "id": "https://metadata.un.org/sdg/10"
+        },
+        {
+          "score": 0.666700005531311,
+          "display_name": "No poverty",
+          "id": "https://metadata.un.org/sdg/1"
+        }
+      ],
+      "study_designs": [],
+      "awards": [
+        {
+          "id": "https://openalex.org/G143763553",
+          "display_name": "全球价值链与中国贸易竞争力研究",
+          "funder_award_id": "71433002",
+          "funder_id": "https://openalex.org/F4320321001",
+          "funder_display_name": "National Natural Science Foundation of China"
+        }
+      ],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320321001",
+          "display_name": "National Natural Science Foundation of China",
+          "ror": "https://ror.org/01h0zpd94"
+        },
+        {
+          "id": "https://openalex.org/F4320335787",
+          "display_name": "Fundamental Research Funds for the Central Universities",
+          "ror": null
+        }
+      ],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 30,
+      "referenced_works": [
+        "https://openalex.org/W1520121287",
+        "https://openalex.org/W1966058735",
+        "https://openalex.org/W1969230115",
+        "https://openalex.org/W1969989100",
+        "https://openalex.org/W1976386631",
+        "https://openalex.org/W1976411034",
+        "https://openalex.org/W1978775682",
+        "https://openalex.org/W1980533847",
+        "https://openalex.org/W1982462648",
+        "https://openalex.org/W1995390188",
+        "https://openalex.org/W2024340445",
+        "https://openalex.org/W2030865829",
+        "https://openalex.org/W2048060960",
+        "https://openalex.org/W2062862727",
+        "https://openalex.org/W2066903071",
+        "https://openalex.org/W2068785272",
+        "https://openalex.org/W2076767594",
+        "https://openalex.org/W2076879578",
+        "https://openalex.org/W2083968653",
+        "https://openalex.org/W2087796980",
+        "https://openalex.org/W2088566276",
+        "https://openalex.org/W2095212640",
+        "https://openalex.org/W2097428547",
+        "https://openalex.org/W2116992982",
+        "https://openalex.org/W2117513178",
+        "https://openalex.org/W2124884000",
+        "https://openalex.org/W2125331782",
+        "https://openalex.org/W2133540707",
+        "https://openalex.org/W2164451921",
+        "https://openalex.org/W2166801223"
+      ],
+      "related_works": [
+        "https://openalex.org/W3098353908",
+        "https://openalex.org/W2024340445",
+        "https://openalex.org/W4409045627",
+        "https://openalex.org/W2248801034",
+        "https://openalex.org/W2056498036",
+        "https://openalex.org/W2609971819",
+        "https://openalex.org/W2530259211",
+        "https://openalex.org/W3013920891",
+        "https://openalex.org/W3188403363",
+        "https://openalex.org/W3036134603"
+      ],
+      "abstract_inverted_index": {
+        "This": [
+          0
+        ],
+        "paper": [
+          1
+        ],
+        "analyzes": [
+          2
+        ],
+        "the": [
+          3,
+          20,
+          39,
+          115,
+          134,
+          153,
+          156,
+          164,
+          173,
+          183
+        ],
+        "relationship": [
+          4,
+          56
+        ],
+        "between": [
+          5,
+          57
+        ],
+        "household": [
+          6,
+          70,
+          77,
+          94,
+          140
+        ],
+        "income": [
+          7,
+          63,
+          71,
+          95,
+          141
+        ],
+        "disparity": [
+          8
+        ],
+        "and": [
+          9,
+          62,
+          102,
+          120,
+          133,
+          145,
+          159,
+          176
+        ],
+        "CO2": [
+          10,
+          60,
+          74,
+          124,
+          169
+        ],
+        "emissions": [
+          11,
+          61,
+          75,
+          170
+        ],
+        "based": [
+          12
+        ],
+        "on": [
+          13
+        ],
+        "a": [
+          14,
+          28,
+          54,
+          112
+        ],
+        "panel": [
+          15
+        ],
+        "dataset": [
+          16
+        ],
+        "in": [
+          17,
+          64,
+          93,
+          98,
+          114,
+          123
+        ],
+        "China": [
+          18
+        ],
+        "over": [
+          19
+        ],
+        "period": [
+          21
+        ],
+        "from": [
+          22,
+          163
+        ],
+        "1995": [
+          23
+        ],
+        "to": [
+          24,
+          37,
+          109,
+          152,
+          160
+        ],
+        "2010": [
+          25
+        ],
+        "by": [
+          26,
+          139,
+          171,
+          182
+        ],
+        "employing": [
+          27
+        ],
+        "two-step,": [
+          29
+        ],
+        "generalized": [
+          30
+        ],
+        "method": [
+          31
+        ],
+        "of": [
+          32,
+          47,
+          105,
+          117,
+          155
+        ],
+        "moments": [
+          33
+        ],
+        "estimation": [
+          34
+        ],
+        "(GMM-3SLS": [
+          35
+        ],
+        "estimator)": [
+          36
+        ],
+        "estimate": [
+          38
+        ],
+        "simultaneous": [
+          40
+        ],
+        "equation": [
+          41
+        ],
+        "model": [
+          42
+        ],
+        "(SEM).": [
+          43
+        ],
+        "The": [
+          44,
+          66,
+          81,
+          127,
+          143
+        ],
+        "main": [
+          45
+        ],
+        "findings": [
+          46
+        ],
+        "this": [
+          48,
+          84
+        ],
+        "study": [
+          49
+        ],
+        "reveal": [
+          50
+        ],
+        "that": [
+          51,
+          69
+        ],
+        "there": [
+          52
+        ],
+        "is": [
+          53,
+          79,
+          131,
+          137,
+          149,
+          180
+        ],
+        "U": [
+          55
+        ],
+        "per": [
+          58
+        ],
+        "capita": [
+          59
+        ],
+        "China.": [
+          65
+        ],
+        "indirect": [
+          67
+        ],
+        "effect": [
+          68,
+          86
+        ],
+        "inequality": [
+          72,
+          96
+        ],
+        "affects": [
+          73
+        ],
+        "through": [
+          76
+        ],
+        "consumption": [
+          78,
+          119,
+          129,
+          135,
+          147,
+          184
+        ],
+        "positive.": [
+          80
+        ],
+        "reasons": [
+          82
+        ],
+        "for": [
+          83
+        ],
+        "positive": [
+          85
+        ],
+        "are": [
+          87
+        ],
+        "as": [
+          88
+        ],
+        "follows:": [
+          89
+        ],
+        "(1)": [
+          90
+        ],
+        "an": [
+          91,
+          121,
+          150
+        ],
+        "increase": [
+          92,
+          122
+        ],
+        "results": [
+          97
+        ],
+        "lower": [
+          99
+        ],
+        "consumer": [
+          100
+        ],
+        "demand": [
+          101,
+          165
+        ],
+        "higher": [
+          103
+        ],
+        "scale": [
+          104
+        ],
+        "investment,": [
+          106
+        ],
+        "which": [
+          107
+        ],
+        "leads": [
+          108
+        ],
+        "excess": [
+          110
+        ],
+        "capacity,": [
+          111
+        ],
+        "rise": [
+          113
+        ],
+        "waste": [
+          116
+        ],
+        "energy": [
+          118
+        ],
+        "emissions.": [
+          125
+        ],
+        "(2)": [
+          126
+        ],
+        "total": [
+          128
+        ],
+        "amount": [
+          130
+        ],
+        "inhibited": [
+          132,
+          181
+        ],
+        "structure": [
+          136,
+          148,
+          158,
+          175
+        ],
+        "influenced": [
+          138
+        ],
+        "inequality.": [
+          142
+        ],
+        "energy-intensive": [
+          144
+        ],
+        "low-quality-preferred": [
+          146
+        ],
+        "obstacle": [
+          151
+        ],
+        "upgrading": [
+          154,
+          172
+        ],
+        "industrial": [
+          157,
+          174
+        ],
+        "technological": [
+          161
+        ],
+        "innovation": [
+          162
+        ],
+        "side.": [
+          166
+        ],
+        "Thus,": [
+          167
+        ],
+        "reducing": [
+          168
+        ],
+        "developing": [
+          177
+        ],
+        "energy-saving": [
+          178
+        ],
+        "technologies": [
+          179
+        ],
+        "structure.": [
+          185
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2567905504",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-12-19T07:32:56.254426",
+      "created_date": "2017-01-13T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W4382009166",
+      "doi": null,
+      "title": "SYMPTOMS OF UPGRADING CONSUMPTION IN RURAL HOUSEHOLDS",
+      "display_name": "SYMPTOMS OF UPGRADING CONSUMPTION IN RURAL HOUSEHOLDS",
+      "alternate_titles": [],
+      "relevance_score": 66.61027,
+      "publication_year": 2015,
+      "publication_date": "2015-09-01",
+      "publication_date_precision": null,
+      "ids": {
+        "openalex": "https://openalex.org/W4382009166"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "pmh:oai:doaj.org/article:a9e5c563015e4125bb37094516ac1a0f",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://doaj.org/article/a9e5c563015e4125bb37094516ac1a0f",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S2738562123",
+          "display_name": "Journal of Agribusiness and Rural Development",
+          "issn_l": "1899-5241",
+          "issn": [
+            "1899-5241",
+            "1899-5772"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "erih-plus",
+            "poland-20"
+          ],
+          "host_organization": "https://openalex.org/P4310317480",
+          "host_organization_name": "University of Life Sciences in Poznań",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310317480"
+          ],
+          "host_organization_lineage_names": [
+            "University of Life Sciences in Poznań"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of Agribusiness and Rural Development, Vol 3, Iss 37, p 407&#8211;415 (2015)",
+        "raw_type": "article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W4382009166"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "doaj"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://doaj.org/article/a9e5c563015e4125bb37094516ac1a0f",
+        "any_repository_has_fulltext": true
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5002150116",
+            "display_name": "Krystyna Gutkowska",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0873-8478",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0873-8478"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Krystyna Gutkowska",
+          "raw_affiliation_strings": [
+            "University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5021924222",
+            "display_name": "Marlena Jolanta Piekut",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6449-5143",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6449-5143"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Marlena Piekut",
+          "raw_affiliation_strings": [
+            "University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University",
+              "institution_ids": []
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 0,
+      "institutions_distinct_count": 0,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 0.0,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 0,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.0,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": null,
+      "biblio": {
+        "volume": "3",
+        "issue": "37",
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T11898",
+        "display_name": "Economics of Agriculture and Food Markets",
+        "score": 0.5292999744415283,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2002",
+          "display_name": "Economics and Econometrics"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/20",
+          "display_name": "Economics, Econometrics and Finance"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/2",
+          "display_name": "Social Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T11898",
+          "display_name": "Economics of Agriculture and Food Markets",
+          "score": 0.5292999744415283,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2002",
+            "display_name": "Economics and Econometrics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/20",
+            "display_name": "Economics, Econometrics and Finance"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11805",
+          "display_name": "Farm Economics and Agricultural Markets",
+          "score": 0.3244999945163727,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2002",
+            "display_name": "Economics and Econometrics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/20",
+            "display_name": "Economics, Econometrics and Finance"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12807",
+          "display_name": "Consumer Behavior and Market Dynamics",
+          "score": 0.026499999687075615,
+          "subfield": {
+            "id": "https://openalex.org/subfields/3312",
+            "display_name": "Sociology and Political Science"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/33",
+            "display_name": "Social Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/rural-households",
+          "display_name": "rural households",
+          "score": 0.7910000085830688
+        },
+        {
+          "id": "https://openalex.org/keywords/household-expenditure-structure",
+          "display_name": "household expenditure structure",
+          "score": 0.7639999985694885
+        },
+        {
+          "id": "https://openalex.org/keywords/disposable-income",
+          "display_name": "disposable income",
+          "score": 0.9430000185966492
+        },
+        {
+          "id": "https://openalex.org/keywords/sociodemographic-factors",
+          "display_name": "sociodemographic factors",
+          "score": 0.7739999890327454
+        },
+        {
+          "id": "https://openalex.org/keywords/consumer-staples",
+          "display_name": "consumer staples",
+          "score": 0.7049999833106995
+        },
+        {
+          "id": "https://openalex.org/keywords/household-expenditure-surveys",
+          "display_name": "household budget survey",
+          "score": 0.6970000267028809
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C30772137",
+          "wikidata": "https://www.wikidata.org/wiki/Q5164762",
+          "display_name": "Consumption (sociology)",
+          "level": 2,
+          "score": 0.7169958353042603
+        },
+        {
+          "id": "https://openalex.org/C48824518",
+          "wikidata": "https://www.wikidata.org/wiki/Q396340",
+          "display_name": "Agricultural economics",
+          "level": 1,
+          "score": 0.4346843957901001
+        },
+        {
+          "id": "https://openalex.org/C45355965",
+          "wikidata": "https://www.wikidata.org/wiki/Q1643441",
+          "display_name": "Socioeconomics",
+          "level": 1,
+          "score": 0.4171462655067444
+        },
+        {
+          "id": "https://openalex.org/C205649164",
+          "wikidata": "https://www.wikidata.org/wiki/Q1071",
+          "display_name": "Geography",
+          "level": 0,
+          "score": 0.37337255477905273
+        },
+        {
+          "id": "https://openalex.org/C144133560",
+          "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+          "display_name": "Business",
+          "level": 0,
+          "score": 0.36261141300201416
+        },
+        {
+          "id": "https://openalex.org/C162324750",
+          "wikidata": "https://www.wikidata.org/wiki/Q8134",
+          "display_name": "Economics",
+          "level": 0,
+          "score": 0.3481922149658203
+        },
+        {
+          "id": "https://openalex.org/C144024400",
+          "wikidata": "https://www.wikidata.org/wiki/Q21201",
+          "display_name": "Sociology",
+          "level": 0,
+          "score": 0.17093437910079956
+        },
+        {
+          "id": "https://openalex.org/C36289849",
+          "wikidata": "https://www.wikidata.org/wiki/Q34749",
+          "display_name": "Social science",
+          "level": 1,
+          "score": 0.08109390735626221
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "pmh:oai:doaj.org/article:a9e5c563015e4125bb37094516ac1a0f",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "https://doaj.org/article/a9e5c563015e4125bb37094516ac1a0f",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S2738562123",
+            "display_name": "Journal of Agribusiness and Rural Development",
+            "issn_l": "1899-5241",
+            "issn": [
+              "1899-5241",
+              "1899-5772"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "erih-plus",
+              "poland-20"
+            ],
+            "host_organization": "https://openalex.org/P4310317480",
+            "host_organization_name": "University of Life Sciences in Poznań",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310317480"
+            ],
+            "host_organization_lineage_names": [
+              "University of Life Sciences in Poznań"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Journal of Agribusiness and Rural Development, Vol 3, Iss 37, p 407&#8211;415 (2015)",
+          "raw_type": "article"
+        }
+      ],
+      "best_oa_location": {
+        "id": "pmh:oai:doaj.org/article:a9e5c563015e4125bb37094516ac1a0f",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://doaj.org/article/a9e5c563015e4125bb37094516ac1a0f",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S2738562123",
+          "display_name": "Journal of Agribusiness and Rural Development",
+          "issn_l": "1899-5241",
+          "issn": [
+            "1899-5241",
+            "1899-5772"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "erih-plus",
+            "poland-20"
+          ],
+          "host_organization": "https://openalex.org/P4310317480",
+          "host_organization_name": "University of Life Sciences in Poznań",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310317480"
+          ],
+          "host_organization_lineage_names": [
+            "University of Life Sciences in Poznań"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of Agribusiness and Rural Development, Vol 3, Iss 37, p 407&#8211;415 (2015)",
+        "raw_type": "article"
+      },
+      "sustainable_development_goals": [
+        {
+          "score": 0.666700005531311,
+          "display_name": "No poverty",
+          "id": "https://metadata.un.org/sdg/1"
+        },
+        {
+          "score": 0.40450000762939453,
+          "display_name": "Zero hunger",
+          "id": "https://metadata.un.org/sdg/2"
+        }
+      ],
+      "study_designs": [
+        {
+          "display_name": "Observational Study",
+          "id": "https://openalex.org/study-designs/observational-study"
+        }
+      ],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 0,
+      "referenced_works": [],
+      "related_works": [
+        "https://openalex.org/W6944716891",
+        "https://openalex.org/W2553668536",
+        "https://openalex.org/W4285740460",
+        "https://openalex.org/W4386988269",
+        "https://openalex.org/W2897026844",
+        "https://openalex.org/W2516812706",
+        "https://openalex.org/W4281808634",
+        "https://openalex.org/W2541522496",
+        "https://openalex.org/W2790236131"
+      ],
+      "abstract_inverted_index": {
+        "The": [
+          0,
+          22,
+          69
+        ],
+        "aim": [
+          1
+        ],
+        "of": [
+          2,
+          10,
+          20,
+          53,
+          71,
+          75,
+          83,
+          101,
+          127,
+          136
+        ],
+        "the": [
+          3,
+          8,
+          18,
+          27,
+          34,
+          48,
+          56,
+          73,
+          89,
+          134
+        ],
+        "study": [
+          4,
+          29,
+          58
+        ],
+        "was": [
+          5,
+          30,
+          67
+        ],
+        "to": [
+          6,
+          17
+        ],
+        "analyse": [
+          7
+        ],
+        "structure": [
+          9,
+          74,
+          135
+        ],
+        "expenditure": [
+          11,
+          113
+        ],
+        "in": [
+          12,
+          26,
+          80,
+          95,
+          110,
+          114,
+          133
+        ],
+        "rural": [
+          13,
+          84,
+          96,
+          115
+        ],
+        "households": [
+          14,
+          97
+        ],
+        "paying": [
+          15
+        ],
+        "attention": [
+          16
+        ],
+        "upgrading": [
+          19,
+          72
+        ],
+        "consumption.": [
+          21
+        ],
+        "research": [
+          23
+        ],
+        "material": [
+          24
+        ],
+        "used": [
+          25
+        ],
+        "present": [
+          28
+        ],
+        "individual": [
+          31
+        ],
+        "data": [
+          32
+        ],
+        "from": [
+          33
+        ],
+        "household": [
+          35
+        ],
+        "budget": [
+          36
+        ],
+        "survey": [
+          37
+        ],
+        "for": [
+          38
+        ],
+        "2004,": [
+          39
+        ],
+        "2006": [
+          40
+        ],
+        "and": [
+          41,
+          63,
+          98,
+          122
+        ],
+        "2012": [
+          42
+        ],
+        "which": [
+          43
+        ],
+        "is": [
+          44,
+          78
+        ],
+        "conducted": [
+          45,
+          57
+        ],
+        "annually": [
+          46
+        ],
+        "by": [
+          47
+        ],
+        "Central": [
+          49
+        ],
+        "Statistical": [
+          50
+        ],
+        "Offi": [
+          51
+        ],
+        "ce": [
+          52
+        ],
+        "Poland.": [
+          54
+        ],
+        "In": [
+          55
+        ],
+        "a": [
+          59,
+          128
+        ],
+        "conventional": [
+          60
+        ],
+        "statistical": [
+          61,
+          65
+        ],
+        "analysis": [
+          62
+        ],
+        "multivariate": [
+          64
+        ],
+        "method": [
+          66
+        ],
+        "used.": [
+          68
+        ],
+        "process": [
+          70
+        ],
+        "consumer": [
+          76,
+          112,
+          120
+        ],
+        "spending": [
+          77,
+          118,
+          124
+        ],
+        "observed": [
+          79,
+          132
+        ],
+        "all": [
+          81
+        ],
+        "types": [
+          82
+        ],
+        "households.": [
+          85,
+          116
+        ],
+        "Disposable": [
+          86
+        ],
+        "incomes": [
+          87
+        ],
+        "are": [
+          88,
+          131
+        ],
+        "main": [
+          90
+        ],
+        "determinant": [
+          91
+        ],
+        "affecting": [
+          92
+        ],
+        "consumption": [
+          93
+        ],
+        "models": [
+          94
+        ],
+        "their": [
+          99
+        ],
+        "level": [
+          100
+        ],
+        "upgrading.": [
+          102
+        ],
+        "Socio-demographic": [
+          103
+        ],
+        "characteristics": [
+          104
+        ],
+        "play": [
+          105
+        ],
+        "an": [
+          106
+        ],
+        "increasingly": [
+          107
+        ],
+        "important": [
+          108
+        ],
+        "role": [
+          109
+        ],
+        "shaping": [
+          111
+        ],
+        "Decreasing": [
+          117
+        ],
+        "on": [
+          119,
+          125
+        ],
+        "staples,": [
+          121
+        ],
+        "increasing": [
+          123
+        ],
+        "goods": [
+          126
+        ],
+        "higher": [
+          129
+        ],
+        "order": [
+          130
+        ],
+        "expenses.": [
+          137
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4382009166",
+      "counts_by_year": [],
+      "updated_date": "2026-12-11T08:11:17.765722",
+      "created_date": "2023-06-27T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W3176491113",
+      "doi": "https://doi.org/10.1088/1742-6596/1941/1/012015",
+      "title": "Effect of Chinese industrial structure upgrading on household consumption structure: evidence from CHIP data",
+      "display_name": "Effect of Chinese industrial structure upgrading on household consumption structure: evidence from CHIP data",
+      "alternate_titles": [],
+      "relevance_score": 64.85728,
+      "publication_year": 2021,
+      "publication_date": "2021-06-01",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W3176491113",
+        "doi": "https://doi.org/10.1088/1742-6596/1941/1/012015",
+        "mag": "3176491113"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1088/1742-6596/1941/1/012015",
+        "doi": "https://doi.org/10.1088/1742-6596/1941/1/012015",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1088/1742-6596/1941/1/012015",
+        "pdf_url": "https://iopscience.iop.org/article/10.1088/1742-6596/1941/1/012015/pdf",
+        "source": {
+          "id": "https://openalex.org/S4210187594",
+          "display_name": "Journal of Physics: Conference Series",
+          "issn_l": "1742-6588",
+          "issn": [
+            "1742-6588",
+            "1742-6596"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "jufo-1",
+            "norway-1",
+            "poland-40",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320083",
+          "host_organization_name": "IOP Publishing",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320083",
+            "https://openalex.org/P4310311669"
+          ],
+          "host_organization_lineage_names": [
+            "IOP Publishing",
+            "Institute of Physics"
+          ],
+          "type": "conference"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of Physics: Conference Series",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W3176491113"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "conference-paper",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://iopscience.iop.org/article/10.1088/1742-6596/1941/1/012015/pdf",
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5101832083",
+            "display_name": "Liping Wang",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0002-9329-1603",
+            "observed_orcids": [
+              "https://orcid.org/0009-0002-9329-1603"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I59483232",
+              "display_name": "Shandong University of Finance and Economics",
+              "ror": "https://ror.org/02e2nnq08",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I59483232"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Liping Wang",
+          "raw_affiliation_strings": [
+            "School of Economics, Shandong University of Finance and Economics, Jinan, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Economics, Shandong University of Finance and Economics, Jinan, China",
+              "institution_ids": [
+                "https://openalex.org/I59483232"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5101526220",
+            "display_name": "Lu Huang",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3891-8274",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3891-8274"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I59483232",
+              "display_name": "Shandong University of Finance and Economics",
+              "ror": "https://ror.org/02e2nnq08",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I59483232"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Lu Huang",
+          "raw_affiliation_strings": [
+            "School of Economics, Shandong University of Finance and Economics, Jinan, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Economics, Shandong University of Finance and Economics, Jinan, China",
+              "institution_ids": [
+                "https://openalex.org/I59483232"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5101832083"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I59483232"
+      ],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 2.6538,
+      "is_authors_truncated": false,
+      "has_fulltext": true,
+      "cited_by_count": 4,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.88051948,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 67,
+        "max": 70
+      },
+      "biblio": {
+        "volume": "1941",
+        "issue": "1",
+        "first_page": "012015",
+        "last_page": "012015"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T11742",
+        "display_name": "Economic Theory and Policy",
+        "score": 0.8910999894142151,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2000",
+          "display_name": "General Economics, Econometrics and Finance"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/20",
+          "display_name": "Economics, Econometrics and Finance"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/2",
+          "display_name": "Social Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T11742",
+          "display_name": "Economic Theory and Policy",
+          "score": 0.8910999894142151,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2000",
+            "display_name": "General Economics, Econometrics and Finance"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/20",
+            "display_name": "Economics, Econometrics and Finance"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10628",
+          "display_name": "China's Socioeconomic Reforms and Governance",
+          "score": 0.03290000185370445,
+          "subfield": {
+            "id": "https://openalex.org/subfields/3320",
+            "display_name": "Political Science and International Relations"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/33",
+            "display_name": "Social Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11898",
+          "display_name": "Economics of Agriculture and Food Markets",
+          "score": 0.022199999541044235,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2002",
+            "display_name": "Economics and Econometrics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/20",
+            "display_name": "Economics, Econometrics and Finance"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/industrial-upgrading",
+          "display_name": "industrial upgrading",
+          "score": 0.9990000128746033
+        },
+        {
+          "id": "https://openalex.org/keywords/household-consumption-structure",
+          "display_name": "household consumption structure",
+          "score": 0.9959999918937683
+        },
+        {
+          "id": "https://openalex.org/keywords/consumption-upgrading",
+          "display_name": "consumption upgrading",
+          "score": 0.7099999785423279
+        },
+        {
+          "id": "https://openalex.org/keywords/supply-side-reform",
+          "display_name": "supply-side reform",
+          "score": 0.8379999995231628
+        },
+        {
+          "id": "https://openalex.org/keywords/chinese-household-income-project",
+          "display_name": "Chinese Household Income Project",
+          "score": 0.6359999775886536
+        },
+        {
+          "id": "https://openalex.org/keywords/quantile-regression",
+          "display_name": "quantile regression",
+          "score": 0.6990000009536743
+        },
+        {
+          "id": "https://openalex.org/keywords/regional-heterogeneity",
+          "display_name": "regional heterogeneity",
+          "score": 0.4259999990463257
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C30772137",
+          "wikidata": "https://www.wikidata.org/wiki/Q5164762",
+          "display_name": "Consumption (sociology)",
+          "level": 2,
+          "score": 0.7640995979309082
+        },
+        {
+          "id": "https://openalex.org/C63817138",
+          "wikidata": "https://www.wikidata.org/wiki/Q3455889",
+          "display_name": "Quantile regression",
+          "level": 2,
+          "score": 0.5535297989845276
+        },
+        {
+          "id": "https://openalex.org/C144133560",
+          "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+          "display_name": "Business",
+          "level": 0,
+          "score": 0.4389636814594269
+        },
+        {
+          "id": "https://openalex.org/C162324750",
+          "wikidata": "https://www.wikidata.org/wiki/Q8134",
+          "display_name": "Economics",
+          "level": 0,
+          "score": 0.3387008011341095
+        },
+        {
+          "id": "https://openalex.org/C149782125",
+          "wikidata": "https://www.wikidata.org/wiki/Q160039",
+          "display_name": "Econometrics",
+          "level": 1,
+          "score": 0.19866633415222168
+        },
+        {
+          "id": "https://openalex.org/C36289849",
+          "wikidata": "https://www.wikidata.org/wiki/Q34749",
+          "display_name": "Social science",
+          "level": 1,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C144024400",
+          "wikidata": "https://www.wikidata.org/wiki/Q21201",
+          "display_name": "Sociology",
+          "level": 0,
+          "score": 0.0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1088/1742-6596/1941/1/012015",
+          "doi": "https://doi.org/10.1088/1742-6596/1941/1/012015",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1088/1742-6596/1941/1/012015",
+          "pdf_url": "https://iopscience.iop.org/article/10.1088/1742-6596/1941/1/012015/pdf",
+          "source": {
+            "id": "https://openalex.org/S4210187594",
+            "display_name": "Journal of Physics: Conference Series",
+            "issn_l": "1742-6588",
+            "issn": [
+              "1742-6588",
+              "1742-6596"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "anvur-class-a",
+              "anvur-scientific",
+              "cwts-core",
+              "jufo-1",
+              "norway-1",
+              "poland-40",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310320083",
+            "host_organization_name": "IOP Publishing",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320083",
+              "https://openalex.org/P4310311669"
+            ],
+            "host_organization_lineage_names": [
+              "IOP Publishing",
+              "Institute of Physics"
+            ],
+            "type": "conference"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Journal of Physics: Conference Series",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": {
+        "id": "doi:10.1088/1742-6596/1941/1/012015",
+        "doi": "https://doi.org/10.1088/1742-6596/1941/1/012015",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1088/1742-6596/1941/1/012015",
+        "pdf_url": "https://iopscience.iop.org/article/10.1088/1742-6596/1941/1/012015/pdf",
+        "source": {
+          "id": "https://openalex.org/S4210187594",
+          "display_name": "Journal of Physics: Conference Series",
+          "issn_l": "1742-6588",
+          "issn": [
+            "1742-6588",
+            "1742-6596"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "jufo-1",
+            "norway-1",
+            "poland-40",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320083",
+          "host_organization_name": "IOP Publishing",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320083",
+            "https://openalex.org/P4310311669"
+          ],
+          "host_organization_lineage_names": [
+            "IOP Publishing",
+            "Institute of Physics"
+          ],
+          "type": "conference"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of Physics: Conference Series",
+        "raw_type": "journal-article"
+      },
+      "sustainable_development_goals": [
+        {
+          "score": 0.41670000553131104,
+          "display_name": "No poverty",
+          "id": "https://metadata.un.org/sdg/1"
+        }
+      ],
+      "study_designs": [],
+      "awards": [],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320327557",
+          "display_name": "National Office for Philosophy and Social Sciences",
+          "ror": "https://ror.org/04m0ms912"
+        }
+      ],
+      "has_content": {
+        "pdf": true,
+        "grobid_xml": true
+      },
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W3176491113.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W3176491113.grobid-xml"
+      },
+      "referenced_works_count": 0,
+      "referenced_works": [],
+      "related_works": [
+        "https://openalex.org/W2783248852",
+        "https://openalex.org/W7138980337",
+        "https://openalex.org/W2362885658",
+        "https://openalex.org/W4293082425",
+        "https://openalex.org/W2375398544",
+        "https://openalex.org/W4415780928",
+        "https://openalex.org/W2257304798",
+        "https://openalex.org/W2945442198",
+        "https://openalex.org/W2337550368",
+        "https://openalex.org/W2375956674"
+      ],
+      "abstract_inverted_index": {
+        "Based": [
+          0
+        ],
+        "on": [
+          1,
+          26,
+          77,
+          95
+        ],
+        "the": [
+          2,
+          20,
+          32,
+          47,
+          55,
+          64,
+          69,
+          84,
+          89,
+          96,
+          106,
+          111,
+          115,
+          125
+        ],
+        "data": [
+          3
+        ],
+        "of": [
+          4,
+          22,
+          49,
+          57,
+          86,
+          91,
+          98,
+          117,
+          127
+        ],
+        "Chinese": [
+          5
+        ],
+        "Household": [
+          6
+        ],
+        "Income": [
+          7
+        ],
+        "Project": [
+          8
+        ],
+        "(CHIP)": [
+          9
+        ],
+        "and": [
+          10,
+          15,
+          37,
+          114
+        ],
+        "117": [
+          11
+        ],
+        "cities": [
+          12
+        ],
+        "in": [
+          13
+        ],
+        "2007": [
+          14
+        ],
+        "2013,": [
+          16
+        ],
+        "this": [
+          17
+        ],
+        "paper": [
+          18
+        ],
+        "analyzed": [
+          19
+        ],
+        "effect": [
+          21
+        ],
+        "industrial": [
+          23,
+          50,
+          70,
+          92,
+          118
+        ],
+        "structure": [
+          24,
+          29,
+          51,
+          67,
+          71,
+          93,
+          101
+        ],
+        "upgrading": [
+          25,
+          48,
+          56,
+          72,
+          94,
+          97,
+          116,
+          126
+        ],
+        "household": [
+          27,
+          58
+        ],
+        "consumption": [
+          28,
+          59,
+          66,
+          81,
+          100,
+          128
+        ],
+        "by": [
+          30
+        ],
+        "using": [
+          31
+        ],
+        "ordinary": [
+          33
+        ],
+        "least": [
+          34
+        ],
+        "square": [
+          35
+        ],
+        "method": [
+          36
+        ],
+        "quantile": [
+          38,
+          87
+        ],
+        "regression": [
+          39
+        ],
+        "method.": [
+          40
+        ],
+        "The": [
+          41
+        ],
+        "following": [
+          42
+        ],
+        "conclusions": [
+          43
+        ],
+        "were": [
+          44
+        ],
+        "drawn.": [
+          45
+        ],
+        "Firstly,": [
+          46
+        ],
+        "can": [
+          52,
+          102
+        ],
+        "significantly": [
+          53
+        ],
+        "promote": [
+          54,
+          110
+        ],
+        "structure.": [
+          60,
+          82,
+          129
+        ],
+        "Secondly,": [
+          61
+        ],
+        "compared": [
+          62
+        ],
+        "with": [
+          63,
+          79
+        ],
+        "low-level": [
+          65
+        ],
+        "households,": [
+          68
+        ],
+        "has": [
+          73
+        ],
+        "a": [
+          74
+        ],
+        "stronger": [
+          75
+        ],
+        "impact": [
+          76
+        ],
+        "households": [
+          78
+        ],
+        "high-level": [
+          80
+        ],
+        "With": [
+          83
+        ],
+        "increase": [
+          85
+        ],
+        "level,": [
+          88
+        ],
+        "influence": [
+          90
+        ],
+        "residents'": [
+          99
+        ],
+        "gradually": [
+          103
+        ],
+        "increase.": [
+          104
+        ],
+        "Therefore,": [
+          105
+        ],
+        "government": [
+          107
+        ],
+        "should": [
+          108
+        ],
+        "actively": [
+          109
+        ],
+        "supply-side": [
+          112
+        ],
+        "reform": [
+          113
+        ],
+        "structure,": [
+          119
+        ],
+        "which": [
+          120
+        ],
+        "would": [
+          121
+        ],
+        "be": [
+          122
+        ],
+        "conducive": [
+          123
+        ],
+        "to": [
+          124
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3176491113",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-12-23T07:11:59.697180",
+      "created_date": "2021-07-05T00:00:00"
+    }
+  ],
+  "group_by": []
+}

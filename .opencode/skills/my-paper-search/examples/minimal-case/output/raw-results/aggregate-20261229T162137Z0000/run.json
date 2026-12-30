@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-12-29T16:21:37+00:00",
+  "query_records": [
+    {
+      "id": "MIN-A-en-1",
+      "direction": "A",
+      "language": "en",
+      "query": "household income consumption structure upgrading",
+      "batches": [
+        {
+          "kind": "api",
+          "path": ".opencode\\skills\\my-paper-search\\examples\\minimal-case\\output\\raw-results\\queries\\MIN-A-en-1\\api\\all_raw.csv",
+          "cached": false
+        }
+      ],
+      "api": {
+        "dir": ".opencode\\skills\\my-paper-search\\examples\\minimal-case\\output\\raw-results\\queries\\MIN-A-en-1\\api",
+        "cached": false,
+        "status": "complete",
+        "raw_count": 10,
+        "unique_count": 9,
+        "sources": {
+          "openalex": {
+            "status": "success",
+            "raw_count": 5,
+            "reason": ""
+          },
+          "crossref": {
+            "status": "success",
+            "raw_count": 5,
+            "reason": ""
+          }
+        }
+      }
+    }
+  ],
+  "historical_batches": [],
+  "raw_count": 10,
+  "per_source_raw": {
+    "openalex": 5,
+    "crossref": 5
+  },
+  "note": "仅聚合本次配置查询的成功/已缓存记录及配置声明的历史真实批次；失败来源保留在各查询子目录的 run.json/status 中。"
+}

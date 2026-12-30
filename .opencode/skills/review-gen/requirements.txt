@@ -1,0 +1,5 @@
+# Python dependency for Word formatting and DOCX tests
+# (scripts/format_docx.py, scripts/test_format_docx.py).
+# scripts/workflow.py and scripts/test_workflow.py use only the standard library.
+# Zotero MCP, Word/PDF viewers, and OpenCode CLI are external requirements, not pip packages.
+python-docx==1.2.0

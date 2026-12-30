@@ -1,0 +1,35 @@
+{
+  "generated_at": "2026-12-30T13:48:24+00:00",
+  "rule_version": "1.8.1",
+  "criteria_id": "synthetic-offline-demo",
+  "confirmed_by_user": true,
+  "input_papers": 6,
+  "proposed_decisions": {
+    "待定": 4,
+    "拟排除": 1,
+    "拟纳入": 1
+  },
+  "directions": {
+    "未分类": 3,
+    "A": 2,
+    "B": 1
+  },
+  "a_subtypes": {
+    "未分类/非A": 4,
+    "A5": 1,
+    "A4": 1
+  },
+  "b_categories": {
+    "非B/未识别": 5,
+    "B1候选": 1
+  },
+  "evidence_levels": {
+    "B(含摘要)": 6
+  },
+  "history_status": {
+    "全新": 6
+  },
+  "ai_assisted_count": 0,
+  "human_reviewed_count": 0,
+  "note": "以上为规则建议，不含AI辅助判断，也不是人工审阅结论；human_decision 全为空；B1候选不等于已证实的B1。"
+}

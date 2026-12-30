@@ -1,0 +1,13 @@
+{
+  "id": "replace-with-user-confirmed-criteria",
+  "confirmed_by_user": false,
+  "topic": "由研究者填写主题",
+  "min_year": null,
+  "max_year": null,
+  "topic_any": [],
+  "allowed_types": [],
+  "excluded_types": [],
+  "inclusion_text": "由研究者先写明纳入条件",
+  "exclusion_text": "由研究者先写明排除条件",
+  "limitations": "程序只做元数据预筛，不能确认全文质量、同行评审状态或最终相关性。"
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "ResearchRabbit 文献发现助手",
+    "description": "个人开发的ResearchRabbit辅助工具，通过标准文献文件进行数据交换。在 dsh 侧栏管理种子文献、导出 BibTeX、导入 ResearchRabbit 导出的 CSV/BibTeX/RIS，与已有 454 篇候选文献及 8 篇 RAG 文献自动去重，注册 rr_* 模型工具，并导出精读与 RAG 候选清单。不调用未公开接口，不读取 Cookie 或密钥。"
+  }
+}

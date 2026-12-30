@@ -1,0 +1,5 @@
+# Python dependency for local SKILL.md validation and skill packaging
+# (scripts/quick_validate.py, scripts/package_skill.py).
+# Claude CLI, browser executables, optional lsof, and CDN-loaded viewer assets
+# are external/system requirements, not pip packages.
+PyYAML==6.0.4

@@ -1,0 +1,5 @@
+# Python dependency for Agent frontmatter/configuration validation
+# (scripts/verify_agents.py).
+# scripts/workflow.py and scripts/test_workflow.py use only the standard library.
+# OpenCode CLI, Zotero MCP, and optional network search are external requirements, not pip packages.
+PyYAML==6.0.4

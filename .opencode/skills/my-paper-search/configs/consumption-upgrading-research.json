@@ -1,0 +1,795 @@
+{
+  "id": "consumption-upgrading-20261229",
+  "title": "居民收入与消费结构升级的关系研究——基于不同测度口径的比较分析",
+  "description": "主题配置：方向A（居民收入作为核心解释变量影响消费结构升级）与方向B（教育文化娱乐支出占比测度消费结构升级的B1-B4分类）。换题只需复制本文件并修改查询与标准，无需改Python源码。",
+  "confirmed_by_user": true,
+  "confirmation_note": "主题、方向A/B、纳入/排除标准与Y1/Y2/Y3口径由研究者在2026-12-29任务要求中明确给出；规则预筛结果不是人工审阅，最终纳排由研究者决定。",
+  "output_dir": "lesson2/my-paper-search-evidence-20261229",
+  "sources": [
+    "arxiv",
+    "scholar",
+    "wos",
+    "openalex",
+    "crossref",
+    "aminer",
+    "cnki"
+  ],
+  "api_sources": [
+    "arxiv",
+    "scholar",
+    "wos",
+    "openalex",
+    "crossref",
+    "aminer"
+  ],
+  "limit_per_source": 10,
+  "from_year": 2015,
+  "directions": {
+    "A": {
+      "label": "居民收入对消费结构升级的影响",
+      "goal": "优先寻找以居民收入为核心解释变量、以消费结构升级为被解释变量的实证研究；区分收入是核心解释变量、控制变量、中介变量或异质性分组变量。",
+      "queries": {
+        "en": [
+          {
+            "id": "A-en-1",
+            "query": "household income consumption structure upgrading China"
+          },
+          {
+            "id": "A-en-2",
+            "query": "disposable income consumption structure upgrading residents"
+          }
+        ],
+        "zh": [
+          {
+            "id": "A-zh-1",
+            "query": "居民收入 消费结构升级"
+          },
+          {
+            "id": "A-zh-2",
+            "query": "可支配收入 消费结构"
+          },
+          {
+            "id": "A-zh-3",
+            "query": "居民收入 消费结构升级 省级面板",
+            "target": "cnki",
+            "note": "定向补充：省级面板/固定效应"
+          },
+          {
+            "id": "A-zh-4",
+            "query": "农村居民收入 消费结构升级 固定效应",
+            "target": "cnki",
+            "note": "定向补充：农村收入与固定效应"
+          },
+          {
+            "id": "A-zh-5",
+            "query": "收入水平 消费结构升级 实证",
+            "target": "cnki",
+            "note": "定向补充：收入水平实证"
+          },
+          {
+            "id": "A-zh-6",
+            "query": "居民收入 消费结构",
+            "field": "TI",
+            "target": "cnki",
+            "note": "定向补充：篇名含收入与消费结构"
+          },
+          {
+            "id": "A-zh-7",
+            "query": "收入 消费结构升级",
+            "field": "TI",
+            "target": "cnki",
+            "note": "定向补充：篇名含收入与消费结构升级"
+          },
+          {
+            "id": "A-zh-8",
+            "query": "居民收入 消费结构升级 影响",
+            "field": "TI",
+            "target": "cnki",
+            "note": "定向补充：篇名检索收入影响"
+          }
+        ]
+      }
+    },
+    "B": {
+      "label": "教育文化娱乐支出占比测度消费结构升级",
+      "goal": "严格区分B1直接测度依据、B2相近测度、B3理论支持、B4相关背景；B1必须找到原文口径证据。",
+      "queries": {
+        "en": [
+          {
+            "id": "B-en-1",
+            "query": "education culture entertainment expenditure share consumption structure upgrading"
+          },
+          {
+            "id": "B-en-2",
+            "query": "consumption structure upgrading measurement indicator education expenditure"
+          },
+          {
+            "id": "B-en-3",
+            "query": "consumption upgrading measured by education culture entertainment expenditure share",
+            "target": "openalex",
+            "note": "定向补充：OpenAlex 摘要检索（不消耗商业配额）"
+          },
+          {
+            "id": "B-en-4",
+            "query": "consumption structure upgrading indicator share of education expenditure",
+            "target": "openalex",
+            "note": "定向补充：OpenAlex 摘要检索（不消耗商业配额）"
+          }
+        ],
+        "zh": [
+          {
+            "id": "B-zh-1",
+            "query": "教育文化娱乐 支出占比 消费结构升级"
+          },
+          {
+            "id": "B-zh-2",
+            "query": "消费结构升级 测度 指标体系 教育文化娱乐"
+          },
+          {
+            "id": "B-zh-3",
+            "query": "教育文化娱乐支出 比重 消费结构升级",
+            "target": "cnki",
+            "note": "定向补充：直接口径"
+          },
+          {
+            "id": "B-zh-4",
+            "query": "消费结构升级 测度 教育文化娱乐",
+            "target": "cnki",
+            "note": "定向补充：测度口径"
+          },
+          {
+            "id": "B-zh-5",
+            "query": "消费结构 教育文化娱乐 占比 指标",
+            "target": "cnki",
+            "note": "定向补充：占比指标"
+          },
+          {
+            "id": "B-zh-6",
+            "query": "教育文化娱乐 消费结构升级",
+            "field": "AB",
+            "target": "cnki",
+            "note": "定向补充：摘要检索"
+          },
+          {
+            "id": "B-zh-7",
+            "query": "教育文化娱乐 占比 消费结构",
+            "field": "AB",
+            "target": "cnki",
+            "note": "定向补充：摘要检索占比"
+          },
+          {
+            "id": "B-zh-8",
+            "query": "教育文化娱乐 消费结构",
+            "field": "TI",
+            "target": "cnki",
+            "note": "定向补充：篇名检索"
+          },
+          {
+            "id": "B-zh-9",
+            "query": "教育文化娱乐支出 比重",
+            "field": "AB",
+            "target": "cnki",
+            "note": "定向补充：摘要检索支出比重"
+          },
+          {
+            "id": "B-zh-10",
+            "query": "教育文化娱乐支出占比",
+            "field": "SU",
+            "target": "cnki",
+            "note": "定向补充：直接占比口径"
+          },
+          {
+            "id": "B-zh-11",
+            "query": "教育文化娱乐 消费结构 指标",
+            "field": "AB",
+            "target": "cnki",
+            "note": "定向补充：摘要检索指标"
+          },
+          {
+            "id": "B-zh-12",
+            "query": "发展与享受型消费 占比 消费结构升级 测度",
+            "field": "AB",
+            "target": "cnki",
+            "note": "定向补充：发展与享受型占比测度"
+          },
+          {
+            "id": "B-zh-13",
+            "query": "消费结构升级 指标 构建 教育",
+            "field": "AB",
+            "target": "cnki",
+            "note": "定向补充：指标构建"
+          }
+        ]
+      }
+    }
+  },
+  "criteria": {
+    "min_year": 2015,
+    "max_year": null,
+    "theory_min_year": null,
+    "excluded_types": [
+      "editorial",
+      "news",
+      "erratum",
+      "letter",
+      "comment",
+      "posted-content",
+      "dataset"
+    ],
+    "allowed_types": [
+      "journal-article",
+      "article",
+      "review-article",
+      "preprint",
+      "proceedings-article",
+      "book-chapter"
+    ],
+    "topic_any": [
+      "consumption structure",
+      "consumption upgrading",
+      "consumption upgrade",
+      "consumption quality",
+      "consumption level upgrading",
+      "household consumption"
+    ],
+    "topic_any_zh": [
+      "消费结构",
+      "消费升级",
+      "消费结构升级",
+      "消费层次",
+      "消费质量",
+      "居民消费"
+    ],
+    "topic_context_any": [
+      "household",
+      "resident",
+      "consumption",
+      "income",
+      "engel",
+      "居民",
+      "消费",
+      "收入",
+      "恩格尔"
+    ],
+    "empirical_markers": [
+      "panel",
+      "fixed effect",
+      "regression",
+      "empirical",
+      "econometric",
+      "instrumental variable",
+      "province",
+      "provincial",
+      "data",
+      "实证",
+      "面板",
+      "固定效应",
+      "回归",
+      "省级",
+      "计量"
+    ],
+    "theory_markers": [
+      "engel",
+      "engel curve",
+      "engel law",
+      "demand system",
+      "aids",
+      "quaids",
+      "elasticity",
+      "maslow",
+      "hierarchy of needs",
+      "theoretical",
+      "theory",
+      "恩格尔",
+      "需求层次",
+      "支出弹性",
+      "理论"
+    ],
+    "a_income_terms": [
+      "household income",
+      "disposable income",
+      "per capita income",
+      "resident income",
+      "income level",
+      "income growth",
+      "居民收入",
+      "可支配收入",
+      "人均可支配收入",
+      "收入水平",
+      "收入增长",
+      "收入结构",
+      "家庭收入结构",
+      "收入构成",
+      "家庭收入构成",
+      "收入来源",
+      "工资性收入",
+      "经营性收入",
+      "财产性收入",
+      "转移性收入",
+      "劳动收入",
+      "income structure",
+      "income composition",
+      "income sources",
+      "sources of income",
+      "wage income",
+      "operating income",
+      "property income",
+      "transfer income",
+      "earnings structure",
+      "不同收入水平",
+      "不同收入组"
+    ],
+    "a_consumption_terms": [
+      "consumption structure",
+      "consumption upgrading",
+      "consumption upgrade",
+      "consumption quality",
+      "消费结构",
+      "消费升级",
+      "消费结构升级",
+      "消费层次",
+      "消费质量"
+    ],
+    "b1_education_terms": [
+      "education culture and entertainment",
+      "education, culture and entertainment",
+      "education cultural entertainment",
+      "education and entertainment",
+      "culture education and entertainment",
+      "教育文化娱乐",
+      "教育、文化娱乐",
+      "文教娱乐",
+      "教育文化娱乐支出"
+    ],
+    "b1_share_terms": [
+      "share",
+      "proportion",
+      "ratio",
+      "percentage",
+      "accounting for",
+      "比重",
+      "占比",
+      "比例",
+      "份额"
+    ],
+    "b1_upgrade_terms": [
+      "consumption structure upgrading",
+      "consumption upgrading",
+      "consumption structure optimization",
+      "consumption structure level",
+      "consumption quality",
+      "消费结构升级",
+      "消费升级",
+      "消费结构优化",
+      "消费层次",
+      "消费质量",
+      "衡量",
+      "测度",
+      "指标",
+      "代理变量"
+    ],
+    "b2_terms": [
+      "education expenditure",
+      "culture consumption",
+      "cultural consumption",
+      "education consumption",
+      "entertainment expenditure",
+      "教育和文化消费",
+      "教育支出",
+      "文化消费",
+      "教育消费",
+      "文娱消费",
+      "教育文化娱乐消费",
+      "教育文化娱乐服务",
+      "文化娱乐消费",
+      "education and entertainment consumption",
+      "culture and entertainment consumption"
+    ],
+    "b3_theory_terms": [
+      "engel curve",
+      "engel's law",
+      "engel law",
+      "engel coefficient",
+      "demand system",
+      "almost ideal demand system",
+      "aids",
+      "quaids",
+      "eles",
+      "expenditure elasticity",
+      "income elasticity",
+      "hierarchy of needs",
+      "maslow",
+      "恩格尔系数",
+      "恩格尔定律",
+      "恩格尔曲线",
+      "需求层次",
+      "支出弹性",
+      "收入弹性",
+      "需求系统"
+    ],
+    "b4_composite_terms": [
+      "comprehensive index",
+      "composite index",
+      "composite indicator",
+      "entropy",
+      "indicator system",
+      "index system",
+      "weighted",
+      "weighting",
+      "entropy weight",
+      "comprehensive evaluation",
+      "综合指标",
+      "综合指数",
+      "指标体系",
+      "熵值法",
+      "熵权法",
+      "主成分",
+      "加权",
+      "权重",
+      "加权平均",
+      "综合评价"
+    ],
+    "offtopic_exclude_markers": [
+      "firm consumption",
+      "corporate consumption",
+      "enterprise consumption",
+      "企业消费",
+      "企业投资",
+      "firm revenue",
+      "corporate revenue",
+      "企业营业收入",
+      "企业收入",
+      "上市公司营业收入",
+      "government education expenditure",
+      "public education spending",
+      "财政教育支出",
+      "政府教育支出",
+      "公共教育支出"
+    ],
+    "preferred_venues": [
+      "经济研究",
+      "管理世界",
+      "中国工业经济",
+      "数量经济技术经济研究",
+      "消费经济",
+      "统计研究",
+      "经济学（季刊）",
+      "Economic Research Journal",
+      "Journal of Consumer",
+      "China Economic Review",
+      "Journal of Asian Economics",
+      "Sustainability"
+    ],
+    "rule_version": "1.8.1",
+    "income_level_terms": [
+      "household income",
+      "disposable income",
+      "per capita income",
+      "resident income",
+      "income level",
+      "income growth",
+      "居民收入",
+      "可支配收入",
+      "人均可支配收入",
+      "收入水平",
+      "收入增长"
+    ],
+    "income_structure_terms": [
+      "收入结构",
+      "家庭收入结构",
+      "收入构成",
+      "家庭收入构成",
+      "收入来源",
+      "工资性收入",
+      "经营性收入",
+      "财产性收入",
+      "转移性收入",
+      "劳动收入",
+      "四项收入",
+      "收入来源结构",
+      "income structure",
+      "income composition",
+      "income sources",
+      "sources of income",
+      "wage income",
+      "operating income",
+      "property income",
+      "transfer income",
+      "earnings structure"
+    ],
+    "income_distribution_terms": [
+      "收入差距",
+      "收入不平等",
+      "收入分配",
+      "income inequality",
+      "income gap",
+      "income distribution"
+    ],
+    "income_mediator_terms": [
+      "中介变量",
+      "中介效应",
+      "中介路径",
+      "中介机制",
+      "重要中介",
+      "中介作用",
+      "mechanism variable",
+      "mediating variable",
+      "mediator",
+      "mediating effect",
+      "mediating role",
+      "mechanism analysis",
+      "机制分析",
+      "传导机制",
+      "传导路径"
+    ],
+    "income_control_terms": [
+      "控制变量",
+      "异质性分组",
+      "分组变量",
+      "按收入分组",
+      "分收入组",
+      "不同收入组",
+      "不同收入水平",
+      "收入分组",
+      "收入水平异质性",
+      "control variable",
+      "control variables",
+      "income group",
+      "income groups",
+      "income heterogeneity",
+      "heterogeneity by income",
+      "grouped by income"
+    ],
+    "income_core_terms": [
+      "核心解释变量",
+      "关键解释变量",
+      "解释变量",
+      "核心变量",
+      "core explanatory variable",
+      "key explanatory variable",
+      "explanatory variable",
+      "independent variable"
+    ],
+    "income_relation_cues": [
+      "影响",
+      "促进",
+      "关系",
+      "效应",
+      "作用",
+      "实证",
+      "检验",
+      "机制",
+      "关联",
+      "相关",
+      "关联性",
+      "correlation",
+      "correlated",
+      "association",
+      "linkage",
+      "impact",
+      "effect",
+      "promote",
+      "influence",
+      "relationship",
+      "relation",
+      "determinant",
+      "evidence",
+      "role",
+      "link",
+      "drivers"
+    ],
+    "b1_total_consumption_terms": [
+      "total consumption expenditure",
+      "per capita total consumption",
+      "total household consumption",
+      "total consumption",
+      "household consumption expenditure",
+      "consumption expenditure total",
+      "居民消费总支出",
+      "消费总支出",
+      "消费支出总额",
+      "总消费支出",
+      "家庭总消费",
+      "居民总消费",
+      "占居民总消费",
+      "占家庭总消费"
+    ],
+    "b1_combination_terms": [
+      "+ healthcare",
+      "+ medical",
+      "and healthcare",
+      "and health care",
+      "combined with healthcare",
+      "combined with medical",
+      "与医疗保健",
+      "和医疗保健",
+      "加上医疗保健",
+      "与医疗支出",
+      "和医疗支出",
+      "医疗保健支出合计",
+      "教育文化娱乐支出与医疗保健",
+      "服务消费（教育",
+      "服务消费(教育",
+      "education, culture and entertainment + healthcare",
+      "education culture and entertainment + healthcare",
+      "+ 医疗保健",
+      "+医疗保健",
+      "+ 医疗",
+      "+医疗",
+      "（教育文化娱乐支出+医疗保健支出）",
+      "(education, culture and entertainment + healthcare expenditure)"
+    ],
+    "b1_income_denominator_terms": [
+      "disposable income",
+      "household income",
+      "income share",
+      "share of income",
+      "占收入",
+      "收入比重",
+      "占可支配收入",
+      "收入的比例",
+      "of income"
+    ],
+    "b1_measure_terms": [
+      "as the indicator",
+      "as an indicator",
+      "as a proxy",
+      "proxy for",
+      "measure of",
+      "measures consumption",
+      "measured by",
+      "measure consumption",
+      "indicator of",
+      "indicator for",
+      "used to measure",
+      "measure consumption upgrading",
+      "衡量消费",
+      "测度消费",
+      "作为消费",
+      "作为衡量",
+      "作为测度",
+      "代理变量",
+      "升级指标",
+      "测度指标",
+      "度量",
+      "指标"
+    ],
+    "b1_multi_category_terms": [
+      "八大类",
+      "七类消费",
+      "七类支出",
+      "各类消费",
+      "八类消费",
+      "一平两降三升",
+      "multiple categories",
+      "eight categories",
+      "eight major categories",
+      "consumption categories",
+      "categories of consumption",
+      "食品支出",
+      "衣着支出",
+      "居住支出",
+      "交通与通讯",
+      "交通通信支出",
+      "医疗保健支出",
+      "八大类消费支出",
+      "eight categories of consumption"
+    ],
+    "b2_combined_measure_terms": [
+      "发展享受型消费",
+      "发展型和享受型消费",
+      "发展型与享受型消费",
+      "发展型享受型消费",
+      "生存型与发展型消费",
+      "生存型消费",
+      "发展型消费",
+      "享受型消费",
+      "development and enjoyment consumption",
+      "development- and enjoyment-oriented",
+      "development-oriented and enjoyment-oriented",
+      "development and enjoyment-oriented consumption",
+      "developmental-type and enjoyment-type",
+      "development-type and enjoyment-type"
+    ],
+    "non_household_education_terms": [
+      "higher education",
+      "student-level",
+      "student level",
+      "student outcomes",
+      "students",
+      "school facilities",
+      "educational facilities",
+      "government education expenditure",
+      "public education spending",
+      "education fiscal expenditure",
+      "高校",
+      "大学生",
+      "学生层面",
+      "学生结果",
+      "学校设施",
+      "教育设施",
+      "政府教育支出",
+      "财政教育支出",
+      "公共教育支出",
+      "教育财政支出"
+    ],
+    "household_consumption_context_terms": [
+      "household consumption",
+      "rural household",
+      "urban household",
+      "resident consumption",
+      "household expenditure",
+      "居民消费",
+      "家庭消费",
+      "农村居民",
+      "城镇居民",
+      "住户消费",
+      "居民家庭"
+    ],
+    "government_education_fiscal_terms": [
+      "government education expenditure",
+      "public education spending",
+      "education fiscal expenditure",
+      "政府教育支出",
+      "财政教育支出",
+      "公共教育支出",
+      "教育财政支出"
+    ],
+    "household_education_spending_terms": [
+      "household education expenditure",
+      "household education spending",
+      "家庭教育支出",
+      "居民教育支出",
+      "家庭文教娱乐支出"
+    ]
+  },
+  "historical_batches": [
+    {
+      "id": "HIST-20261214-API",
+      "label": "2026-12-14 既有真实 API 批次（5源，查询 consumption structure upgrading economic growth）",
+      "path": "lesson2/paper-search-runs/20261214-144053-289432",
+      "files": [
+        "all_raw.csv"
+      ],
+      "direction": "A/B",
+      "language": "en",
+      "note": "历史真实检索结果，只读复用，不重新消耗API配额"
+    },
+    {
+      "id": "HIST-20261214-CNKI",
+      "label": "2026-12-14 既有真实 CNKI 检索（消费结构升级 经济增长，30条）",
+      "path": "lesson2",
+      "files": [
+        "my_cnki_consumption.csv"
+      ],
+      "direction": "A/B",
+      "language": "zh",
+      "note": "历史真实知网题录，只读复用，无摘要字段（摘要列为空），不能补造"
+    }
+  ],
+  "reference_pools": [
+    {
+      "id": "review_pool",
+      "label": "已有23篇文献池",
+      "path": "review/corpus/source_registry.json",
+      "format": "list",
+      "title_field": "title",
+      "authors_field": "authors",
+      "year_field": "year",
+      "doi_field": "doi",
+      "id_field": "id"
+    },
+    {
+      "id": "rag_library",
+      "label": "RAG专题库8篇",
+      "path": "lesson3/rag-consumption/registry.json",
+      "format": "dict_papers",
+      "title_field": "title",
+      "authors_field": "authors",
+      "year_field": "year",
+      "doi_field": "doi",
+      "id_field": "paper_id"
+    }
+  ],
+  "identity_registry": "deduplication/paper_identity_registry.csv"
+}

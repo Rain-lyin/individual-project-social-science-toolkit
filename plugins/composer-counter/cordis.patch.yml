@@ -1,0 +1,3 @@
+- insert:
+    - id: composer-counter
+      name: '@local/composer-counter'

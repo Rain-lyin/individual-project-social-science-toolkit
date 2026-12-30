@@ -1,0 +1,90 @@
+# ============================================================
+# 社科研究AI工具箱 .gitignore
+# 目标：禁止凭据、个人环境、缓存、运行输出、内部核对文件进入版本库
+# ============================================================
+
+# --- 凭据与个人配置 ---
+.env
+.env.*
+!.env.example
+!**/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*
+*cookie*
+*cookies*
+auth.json
+.claude/
+.codex/
+
+# --- Python 虚拟环境 ---
+.venv/
+.venv-*/
+venv/
+env/
+
+# --- Python 缓存与构建产物 ---
+__pycache__/
+*.py[cod]
+*.pyo
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# --- Node.js ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# --- 浏览器个人配置与 E2E 输出 ---
+**/.cnki_browser_profile/
+**/browser-profile/
+**/playwright-profile/
+**/user-data-dir/
+tests/e2e-output/
+**/tests/e2e-output/
+
+# --- 运行产生的科研/检索输出（示例数据在 .opencode/skills/.../examples 内，不受影响） ---
+/paper-search-results/
+/lesson2/
+/lesson3/
+/review/
+/gap-analysis/
+/proposal/
+/backups/
+/migration-evidence/
+/agent-verification-output/
+/my_cnki_pdfs/
+/my_cnki_debug/
+*.docx
+
+# --- 操作系统、编辑器与临时文件 ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.Zone.Identifier
+*:Zone.Identifier
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.tmp
+*.bak
+*.log
+/tmp/
+/temp/
+
+# --- 内部改进核对文件（不得发布） ---
+original-*.json
+改进*.md

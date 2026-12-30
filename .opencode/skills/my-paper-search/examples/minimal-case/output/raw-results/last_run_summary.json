@@ -1,0 +1,60 @@
+{
+  "finished_at": "2026-12-29T16:21:37+00:00",
+  "aggregate_dir": ".opencode\\skills\\my-paper-search\\examples\\minimal-case\\output\\raw-results\\aggregate-20261229T162137Z0000",
+  "raw_count": 10,
+  "dedup": {
+    "raw_records": 10,
+    "unique_papers_including_history": 9,
+    "new_vs_pools": 9,
+    "existing_in_pools": 0,
+    "suspected_duplicate_needs_review": 0
+  },
+  "screening": {
+    "proposed_decisions": {
+      "待定": 3,
+      "拟排除": 3,
+      "拟纳入": 3
+    },
+    "directions": {
+      "A": 3,
+      "未分类": 6
+    },
+    "b_categories": {
+      "非B/未识别": 9
+    }
+  },
+  "query_records": [
+    {
+      "id": "MIN-A-en-1",
+      "direction": "A",
+      "language": "en",
+      "query": "household income consumption structure upgrading",
+      "batches": [
+        {
+          "kind": "api",
+          "path": ".opencode\\skills\\my-paper-search\\examples\\minimal-case\\output\\raw-results\\queries\\MIN-A-en-1\\api\\all_raw.csv",
+          "cached": false
+        }
+      ],
+      "api": {
+        "dir": ".opencode\\skills\\my-paper-search\\examples\\minimal-case\\output\\raw-results\\queries\\MIN-A-en-1\\api",
+        "cached": false,
+        "status": "complete",
+        "raw_count": 10,
+        "unique_count": 9,
+        "sources": {
+          "openalex": {
+            "status": "success",
+            "raw_count": 5,
+            "reason": ""
+          },
+          "crossref": {
+            "status": "success",
+            "raw_count": 5,
+            "reason": ""
+          }
+        }
+      }
+    }
+  ]
+}

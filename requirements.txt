@@ -1,0 +1,31 @@
+# 社科研究AI工具箱 / Social Science Research AI Toolkit
+# 已验证 Python 版本：3.13.17（Windows 11）
+#
+# 安装（在项目根目录执行）：
+#   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+#
+# 一、离线演示必需依赖
+#   my-paper-search 的 offline_demo.py 只使用 Python 标准库；ResearchRabbit 插件
+#   demo/run.mjs 只使用 Node.js 内置模块和仓库内文件。两者均无需 API Key、模型账户、
+#   个人文献库或 npm 第三方包。
+#
+# 二、完整 Python 功能依赖（固定版本，来源 PyPI；不是完整 pip freeze）
+#   PyYAML        skill-creator 的格式验证/打包、gap-analysis 的 Agent 配置校验
+#   python-docx   review-gen 的 Word 格式编排与 DOCX 测试
+#   python-dotenv my-paper-search 读取本地 .env（真实联网检索时使用）
+#   playwright    my-paper-search 的 CNKI 浏览器检索与本地 mock 测试
+#   pypdf         my-paper-search 的 CNKI PDF 解析与校验
+PyYAML==6.0.4
+python-docx==1.2.0
+python-dotenv==1.2.4
+playwright==1.65.2
+pypdf==7.2.0
+
+# 三、不写入本文件的外部依赖（详见 README.md 与 docs/skill-environment.md）
+#   - Playwright 浏览器：CNKI 真实流程可使用系统 Edge/Chrome；或另行执行
+#       .\.venv\Scripts\python.exe -m playwright install chromium
+#   - Node.js：两个自研插件无 npm 第三方依赖，无需 npm install
+#   - DSH（DeepSeek Harness）宿主：仅完整插件工作台运行需要，离线 demo/test 不需要
+#   - OpenCode CLI：Skill 与 Agent 的运行宿主，不是 Python 包
+#   - Zotero MCP、StatsPAI MCP 及 arXiv/OpenAlex/Crossref/SerpAPI/WoS/AMiner/CNKI
+#     等外部服务：按需自行配置，不属于 pip 依赖

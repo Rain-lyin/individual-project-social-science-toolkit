@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Composer character counter",
+    "description": "Shows the current draft's character count below the message composer as you type. It counts the draft's plain-text projection, including spaces, line breaks, and quoted text; attachments and tokens are not included. The count stays in the browser; the plugin adds no model requests and does not change the draft."
+  }
+}

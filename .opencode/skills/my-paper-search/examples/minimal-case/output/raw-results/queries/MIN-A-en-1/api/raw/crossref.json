@@ -1,0 +1,152 @@
+{
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+    "facets": {},
+    "total-results": 1184057,
+    "items": [
+      {
+        "DOI": "10.21203/rs.3.rs-4898145/v1",
+        "title": [
+          "Research on the Upgrading of Household Cultural Consumption Based on Income Distribution Changes"
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2024,
+              9,
+              13
+            ]
+          ]
+        },
+        "is-referenced-by-count": 0,
+        "type": "posted-content",
+        "URL": "https://doi.org/10.21203/rs.3.rs-4898145/v1",
+        "abstract": "<title>Abstract</title>\n        <p>China has implemented a new development policy with domestic circulation as the mainstay and has fully tapped into its potential for domestic demand in the consumption link. On this basis, we uses counterfactual thinking to decompose the income distribution transition into three parts: mean, variance and residual. These three parts are introduced into an unconditional quantile model to construct a three-dimensional consumption decomposition framework composed of growth, dispersion and heterogeneity effects. Empirical research has found that the growth, dispersion and heterogeneity effects have obvious non-uniformity and mutation characteristics. Among them, the growth effect has a positive effect, the dispersion effect has a negative effect, and the heterogeneity effect has a positive effect on the medium and low consumption level groups, while it has a negative effect on the medium and high consumption level groups. In addition, there are obvious mutation characteristics at the 0.5, 0.8 and 0.9 quantile points of each effect, and further exploration of the threshold model reveals that there is significant non-linearity in the effect of income on the demand for cultural consumption. At the same time, the influence of dispersion and heterogeneity on the demand for cultural consumption becomes more and more obvious, and the trend of change in resident cultural consumption demand is the result of the combined effect of various effects. It shows that the simple increase of resident income level has reached the bottleneck for the promotion of cultural consumption.</p>"
+      },
+      {
+        "abstract": "<jats:p>Data elements have become one of the important factors of production. This paper uses the panel data from 10 provinces in China from 2022 to 2023 for empirical analysis, studies the impact of digital economy on the upgrading of industrial structure, and analyzes how the digital economy promotes the upgrading of industrial structure from the perspective of residents' consumption. The results show that the development of digital economy has a significant positive effect on the industrial structure upgrading, and the effect of digital economy after the threshold value; the development of digital economy can promote the industrial structure upgrading by promoting the consumption upgrading; the effect of digital economy on promoting the industrial structure upgrading decreases from the west to the east.</jats:p>",
+        "DOI": "10.61935/aedmr.2.1.2024.p12",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "The Influence of Digital Economy Development and Household Consumption Upgrading on Industrial Structure Upgrading"
+        ],
+        "published-online": {
+          "date-parts": [
+            [
+              2024,
+              4,
+              18
+            ]
+          ]
+        },
+        "container-title": [
+          "Advances in Economic Development and Management Research"
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2024,
+              4,
+              18
+            ]
+          ]
+        },
+        "URL": "https://doi.org/10.61935/aedmr.2.1.2024.p12"
+      },
+      {
+        "DOI": "10.1201/9781003304791-40",
+        "title": [
+          "Impact of rural residents' income on consumption upgrading: Based on the heterogeneity of household characteristics"
+        ],
+        "container-title": [
+          "Computational Social Science"
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2022,
+              6,
+              9
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2022,
+              6,
+              9
+            ]
+          ]
+        },
+        "is-referenced-by-count": 0,
+        "type": "book-chapter",
+        "URL": "https://doi.org/10.1201/9781003304791-40"
+      },
+      {
+        "DOI": "10.2139/ssrn.4967251",
+        "title": [
+          "Driving Consumption Growth: How Media Convergence Shapes Household Consumption and Consumption Upgrading"
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2024
+            ]
+          ]
+        },
+        "is-referenced-by-count": 0,
+        "type": "posted-content",
+        "URL": "https://doi.org/10.2139/ssrn.4967251"
+      },
+      {
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              1,
+              23
+            ]
+          ]
+        },
+        "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Against the dual backdrop of population aging and digital transformation, the digital exclusion of older adults has emerged as a critical constraint on household welfare and consumption upgrading. Using four waves of panel data (2016–2022) from the China Family Panel Studies (CFPS), this study employs a fixed-effects panel model to examine the impact of the silver digital divide (SDD) on household consumption structure upgrading (HCSU). The empirical results show that the SDD significantly inhibits the HCSU. Mechanism analyses suggest that this negative association is partly linked to lower per capita household net income and to reduced household social gift expenditure, through which much of the income effect itself operates. Upward financial support from adult children significantly mitigates these adverse effects. Heterogeneity tests show that the inhibitory effect is more pronounced in urban households, non-co-residing households, households without daughters, and households without downward labor support. A consumption-structure decomposition further shows that the SDD does not merely lower total consumption but systematically tilts the structure toward subsistence, evidencing a structure-specific friction beyond a generic income effect. Adopting an elderly-centered household perspective, this study offers empirical evidence and policy insights for stimulating consumption in an aging society.</jats:p>",
+        "DOI": "10.1515/econ-2025-0240",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Disconnected Elders, Constrained Consumption: The Impact of the Silver Digital Divide on Household Consumption Structure Upgrading"
+        ],
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              9,
+              22
+            ]
+          ]
+        },
+        "container-title": [
+          "Economics"
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2026,
+              1,
+              1
+            ]
+          ]
+        },
+        "URL": "https://doi.org/10.1515/econ-2025-0240"
+      }
+    ],
+    "items-per-page": 5,
+    "query": {
+      "start-index": 0,
+      "search-terms": null
+    }
+  }
+}

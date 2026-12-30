@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "name": "中文课程论文格式（可选起点，非学校统一规范）",
+  "page": {"width_mm": 210, "height_mm": 297, "margins_cm": {"top": 2.54, "bottom": 2.54, "left": 2.54, "right": 2.54}, "header_cm": 1.5, "footer_cm": 1.5},
+  "styles": {
+    "title": {"east_asia": "黑体", "latin": "Times New Roman", "size_pt": 16, "bold": true, "alignment": "center", "line_spacing": 1.5, "before_pt": 0, "after_pt": 12, "first_line_chars": 0},
+    "subtitle": {"east_asia": "宋体", "latin": "Times New Roman", "size_pt": 10.5, "bold": false, "alignment": "center", "line_spacing": 1.5, "before_pt": 0, "after_pt": 6, "first_line_chars": 0},
+    "heading1": {"east_asia": "黑体", "latin": "Times New Roman", "size_pt": 14, "bold": true, "alignment": "left", "line_spacing": 1.5, "before_pt": 12, "after_pt": 6, "first_line_chars": 0},
+    "heading2": {"east_asia": "黑体", "latin": "Times New Roman", "size_pt": 12, "bold": true, "alignment": "left", "line_spacing": 1.5, "before_pt": 6, "after_pt": 3, "first_line_chars": 0},
+    "body": {"east_asia": "宋体", "latin": "Times New Roman", "size_pt": 12, "bold": false, "alignment": "justify", "line_spacing": 1.5, "before_pt": 0, "after_pt": 0, "first_line_chars": 2},
+    "abstract": {"east_asia": "宋体", "latin": "Times New Roman", "size_pt": 12, "bold": false, "alignment": "justify", "line_spacing": 1.5, "before_pt": 0, "after_pt": 0, "first_line_chars": 0},
+    "keywords": {"east_asia": "宋体", "latin": "Times New Roman", "size_pt": 12, "bold": false, "alignment": "left", "line_spacing": 1.5, "before_pt": 0, "after_pt": 6, "first_line_chars": 0},
+    "status": {"east_asia": "宋体", "latin": "Times New Roman", "size_pt": 10.5, "bold": false, "alignment": "left", "line_spacing": 1.5, "before_pt": 0, "after_pt": 6, "first_line_chars": 0},
+    "reference": {"east_asia": "宋体", "latin": "Times New Roman", "size_pt": 10.5, "bold": false, "alignment": "left", "line_spacing": 1.5, "before_pt": 0, "after_pt": 3, "first_line_chars": 0, "hanging_chars": 0},
+    "header": {"east_asia": "宋体", "latin": "Times New Roman", "size_pt": 9, "bold": false, "alignment": "center", "line_spacing": 1.0, "before_pt": 0, "after_pt": 0, "first_line_chars": 0},
+    "footer": {"east_asia": "宋体", "latin": "Times New Roman", "size_pt": 9, "bold": false, "alignment": "center", "line_spacing": 1.0, "before_pt": 0, "after_pt": 0, "first_line_chars": 0}
+  },
+  "references_new_page": true,
+  "citation_superscript": true,
+  "citation_style": "保留原编号和著录内容；未指定GB/T或APA等新规则",
+  "header_text": "文献综述初稿",
+  "footer_label": "待终审稿  "
+}

@@ -1,0 +1,5 @@
+# dsh-researchrabbit-assistant 组合包补丁层
+# 只插入本插件自己的条目；不修改、不覆盖已有谢林模型、字符计数器或其他插件。
+- insert:
+    - id: researchrabbit-assistant
+      name: 'dsh-researchrabbit-assistant'
